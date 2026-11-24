@@ -1,0 +1,41 @@
+name: Stock News Bot
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'   # 每 15 分鐘執行一次（GitHub 偶爾會有幾分鐘延遲）
+  workflow_dispatch:         # 允許在 GitHub 網頁手動點擊按鈕立刻測試
+
+permissions:
+  contents: write            # 允許 Actions 將 seen_news.json commit 回倉庫
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run News Bot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python bot.py
+
+      - name: Commit updated state
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          if [[ -n $(git status --porcelain seen_news.json) ]]; then
+            git add seen_news.json
+            git commit -m "chore: update seen news state"
+            git push
+          fi
