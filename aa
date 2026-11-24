@@ -1,0 +1,7 @@
+stock-news-bot/
+├── .github/
+│   └── workflows/
+│       └── news_bot.yml    # GitHub Actions 自動排程設定
+├── bot.py                  # 主程式
+├── requirements.txt        # Python 套件清單
+└── seen_news.json          # 狀態記錄檔（初始內容填 {} 即可）
