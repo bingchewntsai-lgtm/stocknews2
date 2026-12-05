@@ -12,14 +12,23 @@ from pydantic import BaseModel, Field
 
 # ================= 設定區 =================
 RSS_FEEDS = [
-    "https://search.cnbc.com/rs/search/combinedcms/view.xml?profile=100003114",  # CNBC Top News
-    "https://search.cnbc.com/rs/search/combinedcms/view.xml?profile=10000664",   # CNBC Finance
-    "https://finance.yahoo.com/news/rssindex",                                   # Yahoo Finance
-    "https://feeds.marketwatch.com/marketwatch/topstories/",                     # MarketWatch
+    # --- 國際財經與盤中快訊 ---
+    "https://search.cnbc.com/rs/search/combinedcms/view.xml?profile=100003114",  # CNBC 國際頭條
+    "https://search.cnbc.com/rs/search/combinedcms/view.xml?profile=10000664",   # CNBC 華爾街與金融
+    "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",               # MarketWatch 盤中快訊（純數據與突發消息，無閒聊專欄）
+    "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",               # 華爾街日報 (WSJ) 市場焦點
+
+    # --- 科技與半導體供應鏈 ---
+    "https://search.cnbc.com/rs/search/combinedcms/view.xml?profile=19854910",   # CNBC 科技專區
+    "https://news.google.com/rss/search?q=(TSMC+OR+NVIDIA+OR+semiconductor+OR+%22AI+chip%22)+when:1d&hl=en-US&gl=US&ceid=US:en",  # 半導體與 AI 晶片即時追蹤
+
+    # --- 總體經濟、美債與關稅 ---
+    "https://news.google.com/rss/search?q=(%22Federal+Reserve%22+OR+%22Treasury+yield%22+OR+CPI+OR+tariff)+when:1d&hl=en-US&gl=US&ceid=US:en",  # 聯準會、美債殖利率、通膨與關稅
 ]
 
+
 SCORE_THRESHOLD = 6          # 重要度門檻 (1-10)，想測試推播可暫時改為 5，平常建議 7 或 8
-MAX_CHECK_PER_RUN = 15       # 每次執行最多送給 AI 評估的新聞則數
+MAX_CHECK_PER_RUN = 20       # 每次執行最多送給 AI 評估的新聞則數
 MAX_RETRIES = 3              # 遇到伺服器塞車(503/429)時的最大重試次數
 RETRY_BASE_DELAY = 3         # 重試基礎等待秒數（會依次數遞增：3秒、6秒）
 STATE_FILE = Path("seen_news.json")
