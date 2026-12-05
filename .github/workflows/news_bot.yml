@@ -1,8 +1,6 @@
 name: Stock News Bot
 
 on:
-  schedule:
-    - cron: '*/15 * * * *'   # 每 15 分鐘執行一次（GitHub 偶爾會有幾分鐘延遲）
   workflow_dispatch:         # 允許在 GitHub 網頁手動點擊按鈕立刻測試
 
 permissions:
