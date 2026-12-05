@@ -18,7 +18,7 @@ RSS_FEEDS = [
     "https://feeds.marketwatch.com/marketwatch/topstories/",                     # MarketWatch
 ]
 
-SCORE_THRESHOLD = 8          # 重要度門檻 (1-10)，想測試推播可暫時改為 5，平常建議 7 或 8
+SCORE_THRESHOLD = 7          # 重要度門檻 (1-10)，想測試推播可暫時改為 5，平常建議 7 或 8
 MAX_CHECK_PER_RUN = 15       # 每次執行最多送給 AI 評估的新聞則數
 MAX_RETRIES = 3              # 遇到伺服器塞車(503/429)時的最大重試次數
 RETRY_BASE_DELAY = 3         # 重試基礎等待秒數（會依次數遞增：3秒、6秒）
