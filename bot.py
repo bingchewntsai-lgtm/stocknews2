@@ -18,8 +18,10 @@ RSS_FEEDS = [
     "https://feeds.marketwatch.com/marketwatch/topstories/",                     # MarketWatch
 ]
 
-SCORE_THRESHOLD = 8          # 重要度門檻 (1-10)，8 分以上才推播
-MAX_CHECK_PER_RUN = 15       # 每次執行最多送給 AI 評估的新聞則數（避免初次執行或暴量時超額）
+SCORE_THRESHOLD = 8          # 重要度門檻 (1-10)，想測試推播可暫時改為 5，平常建議 7 或 8
+MAX_CHECK_PER_RUN = 15       # 每次執行最多送給 AI 評估的新聞則數
+MAX_RETRIES = 3              # 遇到伺服器塞車(503/429)時的最大重試次數
+RETRY_BASE_DELAY = 3         # 重試基礎等待秒數（會依次數遞增：3秒、6秒）
 STATE_FILE = Path("seen_news.json")
 MODEL_NAME = "gemini-3.5-flash-lite"
 
@@ -56,7 +58,6 @@ def load_state() -> dict:
 
 
 def save_state(state: dict) -> None:
-    # 限制紀錄長度，避免檔案無限膨脹
     state["urls"] = state["urls"][-500:]
     state["recent_titles"] = state["recent_titles"][-20:]
     STATE_FILE.write_text(
@@ -67,16 +68,17 @@ def save_state(state: dict) -> None:
 # ================= 核心功能 =================
 def fetch_unseen_news(seen_urls: set) -> list[dict]:
     unseen = []
+    batch_seen = set(seen_urls)
     for feed_url in RSS_FEEDS:
         try:
             feed = feedparser.parse(feed_url)
-            for entry in feed.entries[:10]:  # 每個來源只看最新 10 則
+            for entry in feed.entries[:10]:
                 link = entry.get("link", "").strip()
                 title = entry.get("title", "").strip()
                 summary = entry.get("summary", "").strip()
-                if link and link not in seen_urls:
+                if link and link not in batch_seen:
                     unseen.append({"title": title, "summary": summary, "link": link})
-                    seen_urls.add(link)
+                    batch_seen.add(link)
         except Exception as e:
             print(f"[警告] 無法讀取 RSS {feed_url}: {e}")
     return unseen
@@ -93,7 +95,7 @@ def evaluate_news(article: dict, recent_titles: list[str]) -> NewsEvaluation | N
 【評分標準】
 - 9-10 分：突發黑天鵝、重大關稅/出口禁令、聯準會意外利率決議、重磅總經數據(CPI/非農/PCE)大幅偏離預期。
 - 7-8 分：科技或半導體巨頭(NVIDIA、TSMC、Apple、Microsoft 等)重大財報/資本支出消息、美債殖利率劇烈波動、大型併購。
-- 1-6 分：一般分析師觀點、單一中小型股漲跌、例行盤後回顧、無實質影響的市場雜訊。
+- 1-6 分：一般分析師觀點、單一中小型股漲跌、例行盤後回顧、個人理財專欄、無實質影響的市場雜訊。
 
 【近期已推播過的新聞標題】
 {recent_context}
@@ -104,25 +106,35 @@ def evaluate_news(article: dict, recent_titles: list[str]) -> NewsEvaluation | N
 標題：{article['title']}
 摘要：{article['summary'][:500]}
 """
-    try:
-        response = client.models.generate_content(
-            model=MODEL_NAME,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-                response_schema=NewsEvaluation,
-                temperature=0.1,
-            ),
-        )
-        return NewsEvaluation.model_validate_json(response.text)
-    except Exception as e:
-        print(f"[錯誤] Gemini 評估失敗: {e}")
-        return None
+    for attempt in range(1, MAX_RETRIES + 1):
+        try:
+            response = client.models.generate_content(
+                model=MODEL_NAME,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=NewsEvaluation,
+                    temperature=0.1,
+                ),
+            )
+            return NewsEvaluation.model_validate_json(response.text)
+        except Exception as e:
+            err_msg = str(e)
+            is_transient = any(
+                code in err_msg for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED")
+            )
+            if is_transient and attempt < MAX_RETRIES:
+                wait_sec = RETRY_BASE_DELAY * attempt
+                print(f"[重試 {attempt}/{MAX_RETRIES}] 伺服器暫時忙碌，等待 {wait_sec} 秒後重試...")
+                time.sleep(wait_sec)
+            else:
+                print(f"[錯誤] Gemini 評估失敗: {e}")
+                return None
+    return None
 
 
-def send_telegram(ev: NewsEvaluation, link: str) -> None:
+def send_telegram(ev: NewsEvaluation, link: str) -> bool:
     badge = "🔴" if ev.score >= 9 else "🟠"
-    # 使用 html.escape 避免新聞內的 < > & 符號破壞 Telegram 格式
     text = (
         f"{badge} <b>【重大度 {ev.score}/10】{html.escape(ev.title_zh)}</b>\n\n"
         f"📌 <b>核心事件：</b>{html.escape(ev.summary)}\n"
@@ -136,9 +148,16 @@ def send_telegram(ev: NewsEvaluation, link: str) -> None:
         "parse_mode": "HTML",
         "disable_web_page_preview": True,
     }
-    resp = requests.post(url, json=payload, timeout=15)
-    if not resp.ok:
+    try:
+        resp = requests.post(url, json=payload, timeout=15)
+        if resp.ok:
+            print(f"  ✅ 已推播至 Telegram：{ev.title_zh}")
+            return True
         print(f"[錯誤] Telegram 發送失敗: {resp.text}")
+        return False
+    except Exception as e:
+        print(f"[錯誤] Telegram 連線異常: {e}")
+        return False
 
 
 # ================= 主流程 =================
@@ -154,18 +173,19 @@ def main():
     print(f"抓到 {len(unseen_articles)} 則新新聞，本次最多評估 {MAX_CHECK_PER_RUN} 則。")
 
     for article in unseen_articles[:MAX_CHECK_PER_RUN]:
-        state["urls"].append(article["link"])
         ev = evaluate_news(article, state["recent_titles"])
         if not ev:
+            # 評估失敗不加入 seen_urls，留待下次排程補評
             continue
 
+        state["urls"].append(article["link"])
         print(f"[{ev.score}/10 | 重複:{ev.is_duplicate}] {ev.title_zh}")
 
         if ev.score >= SCORE_THRESHOLD and not ev.is_duplicate:
-            send_telegram(ev, article["link"])
-            state["recent_titles"].append(ev.title_zh)
+            if send_telegram(ev, article["link"]):
+                state["recent_titles"].append(ev.title_zh)
 
-        time.sleep(1)  # 稍微間隔，避免觸發免費額度 RPM 限制
+        time.sleep(1.5)  # 稍微拉長間隔，降低觸發速率限制的機率
 
     save_state(state)
 
