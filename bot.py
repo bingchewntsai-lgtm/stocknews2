@@ -21,7 +21,7 @@ RSS_FEEDS = [
 SCORE_THRESHOLD = 8          # 重要度門檻 (1-10)，8 分以上才推播
 MAX_CHECK_PER_RUN = 15       # 每次執行最多送給 AI 評估的新聞則數（避免初次執行或暴量時超額）
 STATE_FILE = Path("seen_news.json")
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 # 從環境變數讀取金鑰
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
