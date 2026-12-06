@@ -1,7 +1,9 @@
+import calendar
 import html
 import json
 import os
 import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import feedparser
@@ -15,24 +17,25 @@ RSS_FEEDS = [
     # --- 國際財經與盤中快訊 ---
     "https://search.cnbc.com/rs/search/combinedcms/view.xml?profile=100003114",  # CNBC 國際頭條
     "https://search.cnbc.com/rs/search/combinedcms/view.xml?profile=10000664",   # CNBC 華爾街與金融
-    "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",               # MarketWatch 盤中快訊（純數據與突發消息，無閒聊專欄）
+    "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",               # MarketWatch 盤中快訊
     "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",               # 華爾街日報 (WSJ) 市場焦點
 
     # --- 科技與半導體供應鏈 ---
     "https://search.cnbc.com/rs/search/combinedcms/view.xml?profile=19854910",   # CNBC 科技專區
-    "https://news.google.com/rss/search?q=(TSMC+OR+NVIDIA+OR+semiconductor+OR+%22AI+chip%22)+when:1d&hl=en-US&gl=US&ceid=US:en",  # 半導體與 AI 晶片即時追蹤
+    "https://news.google.com/rss/search?q=(TSMC+OR+NVIDIA+OR+semiconductor+OR+%22AI+chip%22)+when:1d&hl=en-US&gl=US&ceid=US:en",  # 半導體與 AI 晶片
 
     # --- 總體經濟、美債與關稅 ---
-    "https://news.google.com/rss/search?q=(%22Federal+Reserve%22+OR+%22Treasury+yield%22+OR+CPI+OR+tariff)+when:1d&hl=en-US&gl=US&ceid=US:en",  # 聯準會、美債殖利率、通膨與關稅
+    "https://news.google.com/rss/search?q=(%22Federal+Reserve%22+OR+%22Treasury+yield%22+OR+CPI+OR+tariff)+when:1d&hl=en-US&gl=US&ceid=US:en",  # 聯準會、美債、通膨與關稅
 ]
 
-
-SCORE_THRESHOLD = 7          # 重要度門檻 (1-10)，想測試推播可暫時改為 5，平常建議 7 或 8
+SCORE_THRESHOLD = 8          # 重要度門檻 (1-10)
+MAX_NEWS_AGE_HOURS = 3       # 只抓取幾小時內發布的新聞（超過一律忽略，確保即時性）
 MAX_CHECK_PER_RUN = 20       # 每次執行最多送給 AI 評估的新聞則數
 MAX_RETRIES = 3              # 遇到伺服器塞車(503/429)時的最大重試次數
-RETRY_BASE_DELAY = 3         # 重試基礎等待秒數（會依次數遞增：3秒、6秒）
+RETRY_BASE_DELAY = 3         # 重試基礎等待秒數
 STATE_FILE = Path("seen_news.json")
 MODEL_NAME = "gemini-3.5-flash-lite"
+TW_TZ = timezone(timedelta(hours=8))
 
 # 從環境變數讀取金鑰
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
@@ -74,22 +77,50 @@ def save_state(state: dict) -> None:
     )
 
 
-# ================= 核心功能 =================
+# ================= 時間解析與抓取 =================
+def get_published_dt(entry) -> datetime | None:
+    parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+    if not parsed:
+        return None
+    return datetime.fromtimestamp(calendar.timegm(parsed), tz=timezone.utc)
+
+
 def fetch_unseen_news(seen_urls: set) -> list[dict]:
     unseen = []
     batch_seen = set(seen_urls)
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=MAX_NEWS_AGE_HOURS)
+    skipped_old = 0
+
     for feed_url in RSS_FEEDS:
         try:
             feed = feedparser.parse(feed_url)
-            for entry in feed.entries[:10]:
+            for entry in feed.entries[:15]:
                 link = entry.get("link", "").strip()
-                title = entry.get("title", "").strip()
-                summary = entry.get("summary", "").strip()
-                if link and link not in batch_seen:
-                    unseen.append({"title": title, "summary": summary, "link": link})
-                    batch_seen.add(link)
+                if not link or link in batch_seen:
+                    continue
+
+                pub_dt = get_published_dt(entry)
+                # 沒有發布時間，或超過設定時數的舊聞直接略過
+                if not pub_dt or pub_dt < cutoff:
+                    skipped_old += 1
+                    continue
+
+                unseen.append(
+                    {
+                        "title": entry.get("title", "").strip(),
+                        "summary": entry.get("summary", "").strip(),
+                        "link": link,
+                        "published_dt": pub_dt,
+                    }
+                )
+                batch_seen.add(link)
         except Exception as e:
             print(f"[警告] 無法讀取 RSS {feed_url}: {e}")
+
+    # 依發布時間由新到舊排序，確保最新突發優先評估
+    unseen.sort(key=lambda x: x["published_dt"], reverse=True)
+    if skipped_old:
+        print(f"已過濾掉 {skipped_old} 則超過 {MAX_NEWS_AGE_HOURS} 小時或無時間戳記的舊新聞。")
     return unseen
 
 
@@ -142,10 +173,12 @@ def evaluate_news(article: dict, recent_titles: list[str]) -> NewsEvaluation | N
     return None
 
 
-def send_telegram(ev: NewsEvaluation, link: str) -> bool:
+def send_telegram(ev: NewsEvaluation, link: str, pub_dt: datetime) -> bool:
     badge = "🔴" if ev.score >= 9 else "🟠"
+    pub_str = pub_dt.astimezone(TW_TZ).strftime("%m/%d %H:%M")
     text = (
-        f"{badge} <b>【重大度 {ev.score}/10】{html.escape(ev.title_zh)}</b>\n\n"
+        f"{badge} <b>【重大度 {ev.score}/10】{html.escape(ev.title_zh)}</b>\n"
+        f"🕒 <i>{pub_str}（台灣時間）</i>\n\n"
         f"📌 <b>核心事件：</b>{html.escape(ev.summary)}\n"
         f"📊 <b>市場影響：</b>{html.escape(ev.impact)}\n\n"
         f"🔗 <a href=\"{link}\">閱讀原文</a>"
@@ -176,25 +209,25 @@ def main():
     unseen_articles = fetch_unseen_news(seen_urls)
 
     if not unseen_articles:
-        print("沒有新進新聞。")
+        print(f"最近 {MAX_NEWS_AGE_HOURS} 小時內沒有新進新聞。")
         return
 
-    print(f"抓到 {len(unseen_articles)} 則新新聞，本次最多評估 {MAX_CHECK_PER_RUN} 則。")
+    print(f"抓到 {len(unseen_articles)} 則即時新新聞，本次最多評估 {MAX_CHECK_PER_RUN} 則。")
 
     for article in unseen_articles[:MAX_CHECK_PER_RUN]:
         ev = evaluate_news(article, state["recent_titles"])
         if not ev:
-            # 評估失敗不加入 seen_urls，留待下次排程補評
             continue
 
         state["urls"].append(article["link"])
-        print(f"[{ev.score}/10 | 重複:{ev.is_duplicate}] {ev.title_zh}")
+        pub_str = article["published_dt"].astimezone(TW_TZ).strftime("%m/%d %H:%M")
+        print(f"[{pub_str} | {ev.score}/10 | 重複:{ev.is_duplicate}] {ev.title_zh}")
 
         if ev.score >= SCORE_THRESHOLD and not ev.is_duplicate:
-            if send_telegram(ev, article["link"]):
+            if send_telegram(ev, article["link"], article["published_dt"]):
                 state["recent_titles"].append(ev.title_zh)
 
-        time.sleep(1.5)  # 稍微拉長間隔，降低觸發速率限制的機率
+        time.sleep(1.5)
 
     save_state(state)
 
