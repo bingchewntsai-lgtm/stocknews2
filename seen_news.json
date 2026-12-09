@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
-    "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
-    "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
     "https://www.wsj.com/finance/medicare-for-all-is-a-ways-off-health-insurers-have-a-more-immediate-problem-7135b0aa?mod=rss_markets_main",
     "https://www.wsj.com/finance/investing/bipartisan-energy-bill-has-many-winners-87268541?mod=rss_markets_main",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
@@ -499,10 +496,12 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2ZvcnE4WjA4RDBKTVoxSE1nSWN5R3pXN3pkWkF6aVg5ZGdoamlrYzg1LVRabVZtU3I0YUUxdXpxXzdjMjlDUzg1TXVJNkVZSHZRWjJLSjBXY0lrVFhuNmh2X3NiSWJvQzd4dkx3TGNsN3k0S0xDTUN4b3dPLUlhcURoUFVwMGEwd2JvX3VXVk5GZlNiUTVubVpOY2NQYzVG?oc=5",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzdrYnFVcG51eGxzRzNjenR5MGl1WTlfd0p0cDVib1AyRE4xaGVwUVR2d1g2S3huSkplYmk4WEtuQUVOd2FRSkpKX3h1SklIT25DUkRyaEhOT1YwZDBhZkFXZWRSYVlVMjdvVE9IWFRYQnJMZWVwbDZtYm5PMl8yU01mM1FkMU1oeWk4c2xCS0ZyN0Q2SzNuRW1KX25POWdIdDJZMWVwcXNDRTVXMUZCTWVBaWdYUHVhS2xKRy1HZmY3LXJIMnN4UktmdFRzY3Zxa1VQdDB3ejI?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ1hUcHpXZllBRUxNcFJOdWI0Q0pUeV8wRmRoNGg4UGtaYWxaTGxYTEx1SlhkekJIalVNeHBBVml0cmZpR1VVYmRSMTlVM3pFQ002UVFWY0FZbjUxUkx5bUk3WnBzY3JHa2ZFdHdWbTZQS21qSjQwVTdsTkMtWUFwSENsc1R1UFNNaTFsQ3ctRG8zemFUSHh0aThUaHk3OFpRblNpc3NwaW9IZE41MFpHd013UWN0LVh0Nnc2UnNPRjI?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFRzQUp2S280WlV1SVN2UkRtNWFqaldhV21zYU9Cc2lKU1lPdmMxSWY4Q3c5ck93WEdTZ0l1NnRvcm1JZjFzTW1HWGR3QUVMajNOZzdrTnQ3U28zbzlKdHMxZGZqeWp3V2xSV2RKXzZuVTFWMDZoLTBNWmtCZjZjaEZhTzE2NTJaeklwRzd6LW94UEZWNk4wX1BZMFd1SWN6R2lwaWRzb2FPbDJUUk4teA?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFRzQUp2S280WlV1SVN2UkRtNWFqaldhV21zYU9Cc2lKU1lPdmMxSWY4Q3c5ck93WEdTZ0l1NnRvcm1JZjFzTW1HWGR3QUVMajNOZzdrTnQ3U28zbzlKdHMxZGZqeWp3V2xSV2RKXzZuVTFWMDZoLTBNWmtCZjZjaEZhTzE2NTJaeklwRzd6LW94UEZWNk4wX1BZMFd1SWN6R2lwaWRzb2FPbDJUUk4teA?oc=5",
+    "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaHkzSC1RYy1MSTRkUldHd25wSUxpMjAwSnZZNkl3QkNPSXdZYnNMelZ5czFpRXZ6dXlmVTBIa3V6YWc4TFRVcmRyMm55SDFub19aUEotb09JWVRsTFhPV1FWSXdrUUJ0VnE0cVZFSF9kMDJjZVRRRDlleHE0ZmVrUkxiOHNmRGdyWEtJX0diWVczZk4xekJfdlhacmljTlFCTGxsaVBmdlhTbXRkcmdaRldDN09WaDFPUk9QakRVdGo3OF94Skd0QjRLUjJCV2RNU2pzanM4UXVlTjVsdS1nZVJlT1BtaC1EQ1dyQWZsVU5kU1VoSzBNOGstVkVtNGpFal9rNTVGVDZ2a201cXFF?oc=5",
+    "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUkp1UEd0WjdUZkVmTGlJQmZxWGdoZ0V1WUNGc1JrY01EcXBaVXJfeThaYjJqWERpSzVhWC1wc0VnWUpycGdJUVU5SE9qSTVCV2F5bDlVRS1RM09xSUVadUZneXhrdndzcHJJbGNxeFZ3Qnc3TGRPSzVmejl2ZzJSWG9QRFZZZmFDQjVQby1jU3lYMzRENnBWYkhUZ1RRSWVkdnh1LVZaNGFFTE1HSWtyNHphYng1RjF2ZmhGSkF6Y2ZQTjlKWEZmWTJiQWlwYTBhM1duRGY4NmlBX29GOTFGSV84MHd1TEFfdWRmWUdiT01FOVpLdVVXYzV2V0hPQVo1YU9sM2Q5TTdyVXBZMEg3MA?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
   ],
   "recent_titles": [
-    "道明證券：預期聯準會將連續三次升息",
     "深入解析輝達與北京的「秘密協議」：直到上週才向美國隱瞞曝光",
     "黃金預測：聯準會決議與CPI可能暴露美元強勢的極限",
     "隨著輝達關鍵申報期限逼近，黃仁勳再次卸任輝達職務機率接近一半",
@@ -521,6 +520,7 @@
     "華爾街日報：聯準會決議前夕 美股走高",
     "NBC新聞：聯準會準備迎來今年第二次升息",
     "川普在預期升息前夕斥責美國聯準會",
-    "密切關注今晚聯準會：輝達連續第五天跌勢與記憶體晶片股分歧後，投資人該關注點陣圖的什麼？"
+    "密切關注今晚聯準會：輝達連續第五天跌勢與記憶體晶片股分歧後，投資人該關注點陣圖的什麼？",
+    "報導稱川普直接發送電子郵件給聯準會理事，施壓要求降息"
   ]
 }
