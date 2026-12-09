@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmk2RXptZ0FfYjMxdkNZREZ6bnAzT3RBN2cxblVFWFZRYml2Y1p4UWZJMmdNREFGS1llSWhFd2otRE1VVmhuQ2ttWGZxcFJvRXpvMExWRzdZaHNXRDdicm9KcVVnZDltSUR0RUMyai1HNFZuTngyS2hkSUVOWVhtQXptN1dmUW14aGZldFNKczhBRXRjaUN4Ny1nUXl0X2VIOXNneGtyNDBDYnBfWWFSZTFhRHVEUU15alZqQkJuS2k0bHhxQlpUSmhaYjlsV3lNUC1Hbm4tRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN212Y0lYRlJ0bzNWMV9uWkkzRkNxVWc3ME9xU0tZVnlmcjk5Qm1VSGNjMW5FRXVDd3FYT0h0dzh4TDVhbnRjNFdZRUNKYl82b3cwcmdKTXBKZmFJeGJiNmctQmZPSnR2bldpWjhHTENsVnVXSS1hVVdrRWhiX3MwaXJDZnVhUkRmRjFiaXdWVGpOTXdzRjUwOVFacDFQa2JFcVNFSE0zaVkxTXR0eTJ3bQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaGZoX3dkOEg3VklQcVJnWTBnMVNzRTU2WXFON29FLVE3cWhqNFBKalJkdkxxaHh1NUhORFY0MWtIRWJ1d3BLcmE3Unlta0ltZXBfWVo5V3BrRVRpQkF4azh6aWh1Si1rTUNHX05oNGJVcHROR3d2NjJzeER3dVNuTnRTTTd5NC1aTWJxWUhveGlqWlZSUGIydm9ab3FWcnVXSlE?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2l3R2lDX2RwUVN2QXcxSWE3N2ZlT2U3Q2ZFblBQYk5WOHoxUmxycmhDQjM5ajBsX3lTQWZ6aUN3ZXpUdXdHWkRMWUtlQUxNTFRQMDdoY0JER0FFWDhSWkdxYnVuOEM5UUxoa0FTSVdGWDRaa21CT3BINld5RDR4bFJzVHo2M3hibXNQeHZFd0tFb1NqQnZfM201U2Fzakx1TGRmN3QzZ2d3NzNTdVhGdzFwUXEzbTZwakI0?oc=5",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVEloSm92bkxuTGVtQ1dic0pOeU1SMnI4T1NpLVVoWFJJV04zZWxkMHUxYzA1VUtwd1VQd01HLTM1UTF5Ukl1VDdMVkRJX2JkMl9EdUFnQzZWY1pHRVpMLWZZRHMwWVJMeTNjVWpLUU1OMEpsbWliaHdQZ2pNZldDbDlyLVUzN2NVd3JKbzhsenB5S0pjQmNhS0Z3Y2UzM0FiX3RhMllCZmQxSUFOalpMRF9QbXJ1WG1GOHhndGtZUHlBeVdabHBGUFRKeVdCUVYxTlpMR0h4WlhINnA3RmR6S1Z6dlNkWHEzNUE?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2FpUm1sWWlrMWhzejdib1dxVUVWME5RaUduSW9oUk9RUEpLMTdqY2ZxTjQ0XzFuSjdJcnNkTXlVTWNkT25Gc0x4dVhEeEpnQnVTWmVZVXFXVDh3UFpJN3ZuZDRxU25uTFdvUHc2TUdFbEpRT1ByZTdPdXZLaHB2Z05TMjhiN1R2d1RNOUl5RzYwc2FNeklxRDZ3SDdqbHM?oc=5",
@@ -499,10 +496,12 @@
     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHNIaUcwd2ZVNjdoZnozSHJIbWRmRHBLX0FmVXJBY1M1TXpZMHNvbGZzSjI3cGEzc0Y5WmF2blZTbTgxMlQzbklvRkF5VXdWQlZzU2xOYm9SMnlRT1BvSDY4YUJ0eHdSdVVFYXlrLVR5QURiSnlsdVR0bnpmdlV3aEFfakNLMFBMN0ZzTUFMMzI5dmNOUzA3UEhNMFhLc1p0djZyam1LYWZ5NjJRMWxPREtVcnlrY1o2Rng2eFVNMUxSc0JJb3AtcHVLUUF6WFdIdm54b3IzbU1XT2ZUV0x6Q252ajU2Qlc0S0htTnZEbFpjOWxheU1LcGYxTzhfWGhuUzRMekFmdG4?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzQzaERYSTM2amtaVGlUWmZnREk2SXBuU01FVDBKLXpWdmRTN0ZWMm12WF9wT19lZFcyMVNMNGpva2Q1bVVYVXNoU2h3c3Y3U3pRdnBUelNZMWlIbloxTjJwcTBtTE9zcldrbjhXcXhhVlFTYzg3RzdZemY4d3QzZ3o0NmxfdzNxVFJtU0F3Tm0yMG1lMjFSZ2xHemtjdTVsb2c4QU41QWZEN0M3b0dGd083ZDYybnpzTjVYZGdTcXhfOXc?oc=5",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DZDNYX0JkellEbTNYUEF3T3pnN2l1dTY1cnNqUWxvTWRDT04zR1NJbDA2Wk1TYk8xUUxMQWtGdE5aM09sbjliVnltVTF2QWNZbjYwc3Azak8zU3MtSU1jdkJNZjRRa2x5aVFSMkJHaWFETnZ3VzdZalBB?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQemZncVY0MU9TVXJyQkJXNUxRX0xkLTM4dzJKWWwwRWppYkV3M1pXZnBiVjRoWWJYcmdrTGpQMEpYZGJGVEEwbHRPNVdBZVozZUI1YUo5RDFVNURMV3NBX3huRHBFbnBjVUcwVVBpMWNnbTIwbDVBZV9weFQzQ3FoZF9fbzJJSndfYkhBOGVISEJQVXpOdEpEcXk3aF9sUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlVoNy1hbVdZU2NELTRhTG4zeGFVSGdWeUdhWEtOVi1OdHRtZXlfSWV0S3VKN3puSVJjQ293MVBjRldoYzYwQVZVRkNzcUNlazkxdnh6RWtwcy1yQmJRbkcxTG56TV9LbEdwX3Z6OHEzZXVfREhnRTc5U0dST0h1b3hiX1JJX2NnV2NQMl9RZmZTN0NNb1BBblJRdWlabGhRdHhELTh3b0MyOVY1Y2VjVmxIZk84b2lNSXZzX3l3?oc=5"
   ],
   "recent_titles": [
-    "預期聯準會將於週三升息，2027年可能還會升息幾次？ - CBS News",
     "美國司法部起訴三名被告，涉嫌共謀將美國技術轉運至中國",
     "汽油價格下跌預期將推動11月CPI下降，但核心通膨仍維持高檔 - Morningstar",
     "輝達因擔憂晶片走私阻擋了部分美超微交易 - 彭博社",
@@ -521,6 +520,7 @@
     "直播觀看：聯準會升息後沃許發表談話 - The Hill",
     "CNBC專訪史蒂夫·里斯曼：聯準會釋出了非常鷹派的預測",
     "備受關注的CPI通膨報告將於週四公布：市場預期與展望 - CNBC",
-    "聯準會的鷹派訊息讓股市宛如坐雲霄飛車"
+    "聯準會的鷹派訊息讓股市宛如坐雲霄飛車",
+    "輝達表示在審查台灣晶片出貨時可能面臨鉅額罰款"
   ]
 }
