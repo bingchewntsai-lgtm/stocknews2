@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2dkNXBLSU80Z2tnNFd5QTYzS3dxbVNjem5EVXlfenNHTHpwWm9MLV8zZXhTMEw4RkN3UGxIVmlpZ2JfTXZndEhtRUFUT1c4VkVDR1JzRTV4Nk5xeGZ3TzJMakhhb1JVeEh0ak9WbjV6aXQxbVdCRld5cWk4TWNQT25JYV9qMk5yMFZ4clVvTU8xZEpwLVFyWkJR?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkdmOXBmMFh6dENjb3ZSTzUwSzNtUFEzZElndU5aS3FIUG01bEs3bDl5WkFObmZMNS1YODFVMUZkWkVZUWxveU1GT3BlRjZNT1lwRDJYQXIwcUZZZ0Q5Ujd1QXFBN0pNUElUM2VpdkIzckZfeGFtb1JIWGstZXdhYnV1MGdoLUVDN0xrc1hRWmxnQ0ZoTVNjQk5pQ1RvUlpFYlUwclZoekVJNjQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcTFXa3JWbWY0cG53cjMzRThucm9PUnl0ZEpnMndncktqMnd1czVsWFpabDlXZTJXVVRsSUwwZ3ZVU2kwcGd2NEZBdnM0a1o4N3UxVS1vZTVGMHF2a1RaOUtaZlMtaWxXN0VvaGZMVlFjOWdHdnJESjRNaEpCREliYm94bWJKaGJVUVlHN0Rvazd6eUdmem00YWpVcHlOdVRBX3BsZGd0bEtsYUNHcjlxQnBCTHZmSlNfSzhzaXhlNHg3U05CTHZhbF9lbw?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS1lUc05VQ0tESnc2UDFIYkw3UWpKdUJxbGpkU2xWWXhUaWluY2hfdmtTcjN5cFVweUc1TUV1dDVoZ3NtVHd4X2h2aTlGSFV0LWhTbllkT3NTOFJfS3ZLOXJmaVBpdjR5QjdLSmVTRzRZUlRXbm0wbFhYNndoS0Jqc2N6bXVnTkVw?oc=5",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQejB4dFV2ZmVmcXJiaUc5X2tvNVFvaEk1b214dTQxNTZwUFJkU1JJSDZjcWQ2d0M3NGRHbnc5Vl9faVU5OVBUdHYyR0o2Z3VNQjNib3dsUDJPS3Zkdy1lWmdQQlVrWWNnWXVnSUQzaWdVSVZ1ZUMxVmlkZUp6OXVCMTZpQUlGWWpLMnFSNWxZWUdrOGFUUGw2Yndhd1loSGxXUUJjZ2RBNA?oc=5",
@@ -499,10 +496,12 @@
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2ltTGpWWjRQeV8xSlhYaHNfbmJFbkdobHhNS3RlUkdzamRxU1VkUFBBR3lhOG5keDVyMk1SSWxKajgzdFRuZUM1MmxnV2hNalJWMVhUR1hzYTNoRTlYMHZqemhScUtEUWtfOFc2TGxaaWhnd3k5eWkyWlZrQ21YOE44SE0xY0dNZ1lZQnl4V3pvUW5sX0NiTFdrVzE5NGM?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNU3ZSTXB1STJXUmUwZWVaRXlKTkx6Zmh0eE5tTHBmMW5FbUJaMndhTU96eVlOWlJPS280Y2hoSE1xR0xzSVBZSTZxeFl5VldZdU00Rk9PRWNuZ1RpbVVmUEdfVi1KS0xSdkp1VzBqQ1dlbERscVNlb1VZRHE3WFlTWlZ5SmFjVVZIVDlvQ3g2QVFTaUdFSmhRY2FoRHdzUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNU3ZSTXB1STJXUmUwZWVaRXlKTkx6Zmh0eE5tTHBmMW5FbUJaMndhTU96eVlOWlJPS280Y2hoSE1xR0xzSVBZSTZxeFl5VldZdU00Rk9PRWNuZ1RpbVVmUEdfVi1KS0xSdkp1VzBqQ1dlbERscVNlb1VZRHE3WFlTWlZ5SmFjVVZIVDlvQ3g2QVFTaUdFSmhRY2FoRHdzUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBhZEx0VE9UQ2hSckhWZkFUR3FzUHJGYVFnaXQ2a3RPUURwRjJrWC1MekZieWxTQWkyVUxnV0ZtdVFPQ1NwOFdEUDFQQmppZ2MxM0dtaW5QNjhhNlJkVFlXSTRDSmlZMzZxY0U2TlFXa2lGdw?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE92THdnQWZqbTVEUE9wVl9nUXJZLVpiNXZ5dnJMenhySjZRYmxnQ0JBRm0yREpLYXlBcWJablU5MmR6dmZ0RFRKU1R0VlZhd2dNWXBQVmRMMm9GVHlhMEx2dWNuMkJTX1J4LXJqckM2TGRkRnFYODZuTENOOA?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbTRUeXBJdnRyMEtwTEN0YnFra1ZCanVYMXF1N19iSUlKWlYxQUktY2d1X012dDllVnRoSmdINURjSlo2N1JSbnU1R210ZTBXNWE3WFBweU5sMnBmdVZ4YWoxRUNLZUlyMkx1WnV1WUd4REEwT25UOGpTWWtWb2RhakNoaHNqcExUQ3BmQ3VHaU10NGNOMlBha0xmNU1vMjFhamNTZ0daMmJHbHR0?oc=5"
   ],
   "recent_titles": [
-    "紐約時報：聯準會12月會議四大看點",
     "全市場聚焦2026年聯準會最後一次利率決議",
     "聯準會準備公布升息與最新政策制定者預測 - 路透社",
     "美國聯準會於今年最後一次會議宣佈升息 - 半島電視台",
@@ -521,6 +520,7 @@
     "聯準會將關鍵利率調高一碼，並暗示2027年將進一步升息",
     "路透評論：早盤聚焦：聯準會送上了一塊煤炭（暗示政策失望）",
     "聯準會宣布升息，市場焦點全面轉向CPI通膨數據",
-    "道瓊期指在輝達10-Q財報、博通強勁獲利及CPI通膨數據公布前下跌 - IBD"
+    "道瓊期指在輝達10-Q財報、博通強勁獲利及CPI通膨數據公布前下跌 - IBD",
+    "美國最新CPI數據顯示，11月通膨有所趨緩 - CBS News"
   ]
 }
