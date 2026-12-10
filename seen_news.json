@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1MDB5QXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2htUVREd0VIY2NqcDc4YUtydGVkMF9lanBQQk9iV01Fa0NtY1Z2MTFCeDgzc2YxdFBnQTlSczBleGxodnFLQnZVajJiUWJGUlA5RVdSaEJPbUpwbFp2czRTSHlMNTkyTFBjQ1ZkMDdpNHdwNlk4YjNZQ2V6SDJINWpRMVBZWjNvSlB0NnNyS2p1Z3RCSnEtM3pn?oc=5",
     "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_markets_main",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXBfVXFtRDZPRUpSbTJHWHd4dW5xYUxQRVlOSzdiV2RDQ0tOOWZOUDIyMVpiWFk1bDRXU0VNNlpKa01zUHE5eFBwZnNQWjhvMWpfZmg2eThTT1I5MTIzcmdNMmlGeG95VklhS21HdjhiSnZXWFFici1oaWlrUk14NEc5QUJDQnIzLU5yRVJKajVScUVEN3NlcGNyZlRMLUhyc18xVzExNlFHZWRWNVd4SmtfQ3VoNjdnOXJQUQ?oc=5",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZME9yRGNtTVNfbU1oUFI5dG4xT2lzaHNyNUxIS2w1M2s1b2oyekVmXzVfRm9yUEVtOG85R1poZF9fcDM0dXl3SkRWbXBtcGY0Ml9HU2dyNTdBRWh0clBGU29PVzJmYjlDMTFheGJ3NzNKUVAwdHl3?oc=5",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYm1yRU95LWg3Y1JRUlJqSFpaeG1zRkJNblFReXRLZzNONk02OEpLMmh3TWdNN29ic01xR3UtcUhPbUlyT09qRWVTRG5tZWN6OUZNcUpsY1VJLWV6LU9BNTNQaS1TNjI5QTVBZExVT1F3dG5reFFFSlp5RTkwb1pmRUkzYWF5ZUt6Y3M4?oc=5",
     "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFBYei1qUzgxNV8yck9PTWxEUHdfZnpGWWQ4TF9ZLXJfV3RHeEp6X3hYWGlxSk5jQ3M1cmZ3Vk9DU2xZbUF0R1BnR0xZT09GbWlRbm92YjBMMnRSY3F2UmFNT0tPU2xyREZmY1pfOEtJb0x1UmhXaGhpMUN3eXlMMHZwVlQ3S3BqU3VFQXZkVXRCQURVblEtUTVsRHp5bjVRc29udnNNTm44Qlp4WVRTczJ2NWpHUk92RWFqVU9JbjJVUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWFhdGRsTzZydHhLU2k5WmRaSHFEOXRfSVF2dVRObW9NMHhycG1rQ3lQSDVKUUZhSVlXdWpVRG55SEhrVHVPZlZUeFdMY1lkYnpDdW5RWTNMQnA5Q3NUTzJWa2pzZ1hNRjl2SWRqRkk0aU5uel9NRzhBWGNUaEdfQ3JPa0FPdDYtNmVWZEJadjZZRWpOY0FOUDF3ZTk1a1JCZXpjY3RXMDlNc3B3bWotZGpMYw?oc=5"
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWFhdGRsTzZydHhLU2k5WmRaSHFEOXRfSVF2dVRObW9NMHhycG1rQ3lQSDVKUUZhSVlXdWpVRG55SEhrVHVPZlZUeFdMY1lkYnpDdW5RWTNMQnA5Q3NUTzJWa2pzZ1hNRjl2SWRqRkk0aU5uel9NRzhBWGNUaEdfQ3JPa0FPdDYtNmVWZEJadjZZRWpOY0FOUDF3ZTk1a1JCZXpjY3RXMDlNc3B3bWotZGpMYw?oc=5",
+    "https://news.google.com/rss/articles/CBMingJBVV95cUxPQl93ME15eWUxdkJVZ1F4Yl90djl4Z3JRZlNxWnI0NE5HME5LOWZuRDQ3S0lfWjFRYW5FU2gzTTYxQk9JRjNqMUZPSFY2bVY4azV2QTJvOVpVTzV6Z2s1YUpmXy1FdUYtLTFqbzk4M1owcDVvYlRmYTZqd1c0M3pSWHpFeUVKQ1dDODdLVDZaVV9ocVRwcHc2Y3pqUm1ESjFZZEdTT0RXVER6WlM2X2NJZ1c2X2NQVUtERzd3b2h5N1o0YUo2WjhQdmZuRk9TUGRvVW95Z28zRFc0UUlnVFZwRFA4OC1pU0VuQklWRkxLc0RwNVNJaDRZZ1ZGLS15aVBnbjlFSzktcUhWeVBKOWNyTXNlNGtLaGFiQWszcEtB?oc=5",
+    "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main"
   ],
   "recent_titles": [
-    "川普在預期升息前夕斥責美國聯準會",
     "密切關注今晚聯準會：輝達連續第五天跌勢與記憶體晶片股分歧後，投資人該關注點陣圖的什麼？",
     "報導稱川普直接發送電子郵件給聯準會理事，施壓要求降息",
     "美國公債殖利率在預期聯準會降息25個基點前下跌 - WSJ",
@@ -521,6 +520,7 @@
     "輝達執行長黃仁勳赴國會作證",
     "華爾街日報：美國公債殖利率走高，因投資人消化聯準會的鷹派轉向",
     "11月通膨報告於今日出爐：市場預期與展望 - Business Insider",
-    "隨著聯準會抗通膨之戰面臨CPI考驗，美債漲勢消退 - 彭博社"
+    "隨著聯準會抗通膨之戰面臨CPI考驗，美債漲勢消退 - 彭博社",
+    "聯準會將關鍵利率調高一碼，並暗示2027年將進一步升息"
   ]
 }
