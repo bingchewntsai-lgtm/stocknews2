@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTVrbGJual9taEZsUDJkME5kSzItT1ZJQWtjQ2thanZJR3lhR0xOdVROZWpsUkpLTTFDZEZ2V19Gb0dYdElESXFwSGZTeGZWYTVFVUV5VXFNWGxlX0dZb2d1SmN0Zl9VTWZYcm1JeEhSdTYzVWgwLTJBRjNBVnZaOGdzbHlIeEU?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEljdUR0VTlhTDdrU0tFdHlMdnpqSVU4RmlSd0dpaVFGX0dfSXpLdEp0U1ZzbHZhNGRoUDJ1TkoxakRRc3N0Mi1qbGc3LVU1T2pETWlaOEVYcVoya3o0R056aUVrdXQ4eEdJbzdVUEtJZ3UydERxeS03YmVQRWUtY0xXV0sxdXRiTmsyb1c1WjdOeFhEakUwb3ZTQVE5SFZ4ZDlrblRtTXlyTmxTTmFrbm1B?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtSjZ2MVBzcTdmYjRmUEVZS1JydmI0UzVxQ2IwdnJOUml1U2REak5KVnRvT2tkWDZuU2s0UHRrYktxUXV0QU4xODlQdnA1X0Nnd3BnbjZZUEw1M1RpNzduY3gwRjljRl9PTk4wbTlibGdHYzBDaEQ0WjFOaw?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmZJQ1NvQTdYUWdoZklxVXJaTUhpWkM1RDlOZ25rUlNQTzFCdjdMOGxETDVDN2o1bUV6aGtTcHpUZmZXTUJ6WHRScDFUVnhjZnFjelpJSTFDUnktMlZ0a1RuWGpYTDBrZmI2Y0xFcVUxZ0FHX29jV19sS0V2dy1pSVdqc0NDU3NwZ2F5VV9jYnZkN0N0MjFJY3FoUFdHbV9o?oc=5",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeW5IbGNDNklpa192QndNT3UtNmlTTU9aei15UlJrUzhkczJhNFJBbFIzWkZlS0J2bnJXVDNjZ2lJV1o4WC11UFhnVm9HQnhYOHNRRXJHdXRMZXloZGlWS1hHSHF3bElpd04xOHoyUlgxdTNiU0pDb1RDM0lEX3MzUWJGeTBfbWxTZkFNQ2ZQSmtnZWdhbmc?oc=5",
@@ -499,10 +496,12 @@
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORUlCWXd1Q0pQWDkydGxrdHN1ZE5MWVdLNHEwQ1lXMm94MkduczVWajFMcDNGZHZuVS10Vm9KQXBfejFTUHZfVUJhZmNmT2tNdHBhWEtZRnZJYmloV3FSaDB3TXdwUXdlUGItT0NfOVVtQnJxX1VkMHNxYUVnOXZjY0pJd2JxeFZMM1NIczd5MFZCTzI4d3pMUjZYcFowVk1feFNnaVRnZl9YQS1TNmdVbXFsWGlTVkpHc2Jsd3VNMG9oYml0ejAydjRRc1ZHczhkTnBhcktTWQ?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVXF0ZFNwUnM3SE93VEZqOXBPVTd2TGxzUWc0U3hSdldfQlNrb3RaelN0UlpNd2prMDlWa1NmSXMzNV9SbUpFaWF2R2N4dEt6WkJraXFzU0dWeGk4WENBakl4S3JjaVcyS1MzN2Q0QjY3MlJJMmZrWS15VU5Xcm5QTk5OVEVmSEhYWXdDVk10b0JXMzJDYVR2Z0J6YW9TMWI4VElmYw?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUJWRE5kYThhdzY2YmpwY09pTVZrdzAxejN3V20xVHl3NkdvdW5NcjE5Z09uUVR1UkJCaUMxUkZQMlNVTU5Va2N4QldEYWI4bzhGVHBrbnNuWnQzQjJ0ZHJPMXJOdHF2d2h0cDIyZXdRamxWblpyNkotUW5RZF9wNXNLNndUMUpGUFZrbGFmNndYV3hrRmc0NTBqaU92ZjFTM0pDZW96UGpYZlE?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa1ZkQjJjZ091bzJITjhjZGFKdzdkMy12VlozdEtySkQtWFF1V3V1RS1pLW56R0lHRjFJdDRvTC1ZMVNQWlJYbE9yeUtfcjFkRWppQmdVLUZQaFJiby1mdEc1NzN1aHhxZl9jamhyYkJnN21RZW1aRUh2U3VSZUUydTlHRzhRZw?oc=5"
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa1ZkQjJjZ091bzJITjhjZGFKdzdkMy12VlozdEtySkQtWFF1V3V1RS1pLW56R0lHRjFJdDRvTC1ZMVNQWlJYbE9yeUtfcjFkRWppQmdVLUZQaFJiby1mdEc1NzN1aHhxZl9jamhyYkJnN21RZW1aRUh2U3VSZUUydTlHRzhRZw?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejFKZlBlNlc4TkE5LXlMcUZobzhXT2RDcUhKaWQ1VjE5eXNxdURoVWZFZ0RRVllrcVlaaTVTM3lRQzAzRmRKM3BmNHJ6RldEc1AtakpNTDdDUHhhNFpzV3dGR0pSVUN0Mkx1dHhPY0g0TzFPN19vS3c0VER4ZlRsODhmdWxiSkY5OGxLSkRn0gGTAUFVX3lxTE92aHFRVXpES2Ixekw4aXA3dVdxYTNRZ2FSSXE5WjJhVFhQVzBpOUF5Q0tHNnhCUUowMmdKejFaTmhrQTJGUjJXaWVJQldCQUtPV0xKaFJNUHNKR2c1WG5SYUN6aHBaYXpFa2dxSFVBb19Hdk4xdWI1TUhKQ0xGYXU2ckdQejY3UlU3R1ZxQTQ2TkpPUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3V3dXQ4T3BWazRzbWhseFNvWTRuSGJmR1V4NmNLMjJCdjZaaUcyU2dra3ljT1BjcXNqNU9lM3RDdzhmeWJzTUFObkY5blZLa1FVWTFjZkdCUEhpUG9pQ2d3aXdudkhZbFZXSHo0WlU4U1hINjBDR25JWlpITXd5SnlXdDZ2Tko5U2wzNW5fRjBlcXpSTURwa3p2NGJaVGZSV0E1NQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5"
   ],
   "recent_titles": [
-    "華爾街日報：美國公債殖利率走高，因投資人消化聯準會的鷹派轉向",
     "11月通膨報告於今日出爐：市場預期與展望 - Business Insider",
     "隨著聯準會抗通膨之戰面臨CPI考驗，美債漲勢消退 - 彭博社",
     "聯準會將關鍵利率調高一碼，並暗示2027年將進一步升息",
@@ -521,6 +520,7 @@
     "道瓊指數週四下跌，因聯準會在通膨疑慮下調高利率",
     "聯準會升息之際農業債務攀升 - News Dakota",
     "華爾街日報：美國國會現在將川普政府納入針對輝達的審查視線中",
-    "聯準會升息後道瓊指數暴跌 1,586 點"
+    "聯準會升息後道瓊指數暴跌 1,586 點",
+    "隨著輝達危機加深，川普在黃仁勳回歸中的角色引發更多審查 - CNBC"
   ]
 }
