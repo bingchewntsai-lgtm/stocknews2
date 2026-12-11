@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQem1WMmxfYlZIbktTTEhyNkg2YmdGbnc2ZjByaTAzYnlCSThYM1pPM3JRZ2U1QnExNFVrc0tEaGcwRlNUU1NlZUlNQnNSdUNSdGgycnQ2LWxjWVl4UWVhSWMwbXBYYmFzVjh0ZkxLUDVuNmtMT1JYMkg5Uks5SnR1d0l2THJVMm9XZkd1ZW4yVFhXeFQ0b2ZjQUxfT2J4ekZCbDJYbGVCR29CMEJqMUNQa2NVMA?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXlFU09DY1dNcmJjZWE0ZnNHTkhnRmFHOU14MGQ4b3lMNmZtZ2JJUVIybFJOMzZyUmtRX2N3Q1diQnlxYzJsSnRfSGRZa21YNkdDdmgwWEpzbWFpNjJDdHpldTFrR0kwN21Yc2FiS1R2WXVtQllEWncwaklvRVdkLTlNdw?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV3RCdzZONmpJWTFLdV9MWGUyVFdfZHk0TU4tdExoZ1gzbC15ODdhbWdCS1ViZHNiVDVlT1ZJWEdZcTFMc3lXaEQ3eERIOEhoQ3V2dG5ZeENHZmgyTTROaXA2OTcwUUplMTZHSk5sWHFWMTdKQl94dllOOFdRM3RGZW5FZ2t0cE9UQzlEcWVsbzVUbjdO?oc=5",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYWMzSDBrVzF4SkpncU1OVlBVdW1DSExoSjk2MUgxYnhhS2JqVXgzaTBhWkxYSXFuNDJPVjZVWXVjb2pKRkJvNHNQX3BJTFhBOFBlSzNjZU1UVXJlajJFdk1IcTBWT3VLZ18xVUNNNmVaR0xsS3ljNUxOZGJzZ0d6SVNmVmpOMUdhaDh4NUFmLUlJUmtBOHgtbTFfQkdibjNwVjNfTllGNWhQZTJkX2xBZ3FEOFczWlhHWHNWR1pBSGt5cWtTVkEtVW95MA?oc=5",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5",
@@ -499,7 +497,9 @@
     "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE42bTBON3JMTlZuZk5KUzUyQTdvYkxHQTcyLTY2cVZmVzRiLWdkYWF6QnlIUWYwSE5aeUNKZV84MVhsb3BZa1Q3MVJBQnZ4ZHVwbDNrQ29VckxMeDI4RjdIaEpmWVRaT2FQRUdnWkdmMzdDNjQz?oc=5",
     "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0F6UlhKQUhXM0xfNDZ4WXk5VGFTdTdva29iNXRTS3dyVHdVUWQ1bER0bDd1bnBYMG9NazRwdUdZTFdGVUFQUHZtSDBIbHlybHZsdDhrLU1Ra0Y1V0w3ZURWR3lxZWd3cEFuSk9MMjA0UHZGTG9mZF9uNG1HSGhhbTVwbzF4NWlwUFJ2eWxBNXdaTk1nYW1oNkNNa2xXTWhTWlpR?oc=5"
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0F6UlhKQUhXM0xfNDZ4WXk5VGFTdTdva29iNXRTS3dyVHdVUWQ1bER0bDd1bnBYMG9NazRwdUdZTFdGVUFQUHZtSDBIbHlybHZsdDhrLU1Ra0Y1V0w3ZURWR3lxZWd3cEFuSk9MMjA0UHZGTG9mZF9uNG1HSGhhbTVwbzF4NWlwUFJ2eWxBNXdaTk1nYW1oNkNNa2xXTWhTWlpR?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNk8xOEdvMU1hX3dzQ2duSXhOV0pHN0pQUU0tTy11Rm1QeDJoSTZmVUdOSmFCTzZPWVFBM1FseFg1dW5WcFYySDBTdlBfTmprZmVpM2E1Sl9yZ1o2aXk5WjA0Zjl4cnNnbHZ1aE9VNC1fUkUwanlaQ2c1U2QzTlBaVXJrLVZlSmx4RjhDM2dPZ0ZBaUlidEk0SEZpTmdiTGJZbDRCTlZn?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanB3MERlSFo0V0ktRDh5SDd1OFdzUm4zcFpCVVpzUldlaFdpWFVsN3BaQkdscFVUZC1aMlpFSGVpTWtfT0hZX3BBVnJwMG40YW5mOUluMG1CbVczOVRERjVmTnF4Yk9pX1ZHM0VnNURldzJycEw1UW5OejJhTTZoVFQ5ZzFPQllhTzY1OS1LQnJscHVmeVE?oc=5"
   ],
   "recent_titles": [
     "輝達表示在審查台灣晶片出貨時可能面臨鉅額罰款",
