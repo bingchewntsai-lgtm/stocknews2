@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSGxPbTFGcThBMnZoYVYwd3F2SUx0Ty1xeUJVZXd4QkJlSHhkVWRJeDlzM3o1QW5MQ0ktb3VzclpHZ01MeDVnWXFQak5XN0ltemJsTzJ4WldBWHlfWDRfemhpUFZ6d3Y0VUFEOVZ0Sll0SEhzNVdWQnB0U1ROVGRLMjQ3RWxJWFlsd3FCYmFzNElnQlotbmk4djBiWmllNkJPOTZORENfdWFWLUhWVWN2dg?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVlyNzZ1WEJQUDF2WjB1VExLejhpSE12QTNoR2E3bjgyaUJfdFpYLUtkckNFT3ktQUpDYzl2WUNuZlJzMm1XTDNtNkNIWjBJeGZpWmdZamR6aW1fcWpuVkdtelgtUlgxWVhWYk5oakxtQzU1VTZDbkZqYjZpMWhtT2xqa3YzWVY5dVpFMGNDeDY?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GSjU2WW9nRV8wbTJIcVNBUndYQjdiTG9vLUdsZlNPVE13aWtXM3ZKOURMS3VHRlY4UjlaUlVRX0V5NVZVZ0F0a0xGU2pvZHBYRHlIbU9qNmR0QV93em40b0xfalZSaW1rNjVuNmxFNG9kUzg?oc=5",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMi1TbHN3XzJfZTY4ME9tajQ3ZEhIT1FNYVYwU2E1bnB0VHFCSWRPdlRCRjBOUlRYcjBVRDJFalphRlFreVRraDhOZUpkU3FSd3FMb3A3SW5rbGswem5oa3pnbHk2TjQ2VFI1MmEybkcyeEVjaG1CWU41RTdEeG9fN0FOTEEyWUwtV2tOb1hGcG96VE12YnYzRHBkd0EyYjdlZXE1a0Qtdl9DQlJySU02bkg2MGxMOG02NURWbDRxakoyUnZPME1Oc1Y2TW1DZGp2aUI4?oc=5",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONnc0MEljNUZvdG9tRTZUT01EUUFnY1BFVVNXVWNJN1VnWE1hRENLU0dtalZWOFdEY1pXV3lvSlpkZjVic1hyWEIyR3NuTlk1cmZtaFZwMmxQQnRNVFA5c0s1OFFFRmdIeV83M0dmbGRObE1ERVcyblNqZWJlOTJMRFUtRENSSFpvZmxhcE1Vakd1Q0lab0Q4UUNFUzVxcEJJR0N3RnFWamdVMFBJdHVJMUt2VUhidTktZVZ0QXpxVFc4bTVIekFobk9pZFRER2JrSWc?oc=5",
@@ -499,10 +497,11 @@
     "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjhRcnpsTFhrZXQxWUpES3g1YVhyS0NvRXRZVGFuOFpDWTBLYVlXV05ueWpZR0RZdllVUkZPbWV4YmdPWkR2bHVxVlBMaWg0enRBUy1qWFI0N1BKdUp6N2p2dGlhaVBha0pWZlVTTXRzOFdpVUU0MVJGYUNQQUkyMzNhVWx5Z2I3ZzJUNWF5LXNBaS16U0E?oc=5",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNko4UVk1aE9SM1lDUVBCXzMwSGZoQndSNEdKdExqaEtLSTB6SHVEUHl3V0IyX09mTElLMnVDZndoN0x6Tld4M2dybWxxdjhPYlB2dGZaWGxDRk5KR0lQWlBVZGVDdXc3MngxZXhJbWh2TE1yNVE4OUJseTI4bVNVYUZzejdSTU54Rm5hZWdVYjctbjZBWnpGTHdPTkJoaUlTVTFQUjhn?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkZjN1RwNHhJWE1CbmREM29WWXh2RkxwYW15WXUyc2VJN196OXFmbjhha3RPMlNKbDB3ZlJQTFBCY19DUHZweXBrRkhMeWx0SzhaWm1weHZsbVhpa1I1RlYwMGY3dGROcWdTVG1wMFRTR2tjQW1TZFlzRXBkR1NaMFVkSlR2MUZFSWxQNld4czlDYUpxT2hSVTNCTlI0RVN0WGtiVEE1alczbkJXaGc?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkZjN1RwNHhJWE1CbmREM29WWXh2RkxwYW15WXUyc2VJN196OXFmbjhha3RPMlNKbDB3ZlJQTFBCY19DUHZweXBrRkhMeWx0SzhaWm1weHZsbVhpa1I1RlYwMGY3dGROcWdTVG1wMFRTR2tjQW1TZFlzRXBkR1NaMFVkSlR2MUZFSWxQNld4czlDYUpxT2hSVTNCTlI0RVN0WGtiVEE1alczbkJXaGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVUxTmktSm1QME05Ylh6dUpXalNjT3FGLWV4R0sxOGhtdW9YUDhoY29NN2dRLTZUUFBuMjlUd01yR0l5c0ptTDNYcEdJY1JBTUFCZGhhbzNrcmw1X21LNGdlVmkwcHkyMTFnS0ZnNTZFTzd4ek9Mc3BJVy1abGh3WGdKYVZlNzVWTlZVQlJMaXV6Y1l4VndKR3hsaDdGT3hjOUU3YWVVZnpVMzhZTy1ua3U3TWxPNGw5QlljRENBY1RWZW41cG9jbnJn?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQk1OVEFtSzRRM3I4Z2xyRzZTb0VOQlZaQWdiSGtseDAzSThzX1p0ZjVfbl9DV0FpNmFHSXVEZDlkT1lYaG5vcDFkZnBiMU1hYUNoc1VjM0V4TGRxMENMbUdtd0pCRTdscERyd1dUSHlVczVzUEdvbF9ENUNwcDNsQWVSX1ZUOGdUTHlKUDl0YW9wSG91NHZvUXA4bktaSFlUNzI0eVhaVG41SzlMYS14cEpiMl9xT3k2OUQ3R1VvSEJhVjQ?oc=5"
   ],
   "recent_titles": [
-    "備受關注的CPI通膨報告將於週四公布：市場預期與展望 - CNBC",
     "聯準會的鷹派訊息讓股市宛如坐雲霄飛車",
     "輝達表示在審查台灣晶片出貨時可能面臨鉅額罰款",
     "輝達在延遲提交的10-Q報告中，將失去執行長黃仁勳及相關調查列為新的風險因素",
@@ -521,6 +520,7 @@
     "晨星：儘管11月CPI下降，聯準會未來升息可能性依然存在",
     "輝達執行長黃仁勳在眾議院情報委員會的聲明中詳細闡述全面性出口管制",
     "彭博社：輝達表示將掌控晶片流向並保留所有權",
-    "Nscale數據中心暫停計畫引發AI類股拋售潮"
+    "Nscale數據中心暫停計畫引發AI類股拋售潮",
+    "輝達執行長黃仁勳在眾議院情報委員會簡報中道歉並坦言晶片遭轉賣至中國"
   ]
 }
