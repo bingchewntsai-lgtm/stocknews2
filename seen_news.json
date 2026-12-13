@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVk2R1NJSFBaakFxWHhHQ3pDS3VnUUpmN1llOGlBald5cHZ6bEVZdlhvc0ppdGNZbkpMQkVyQmhBejRQSlhTX3BUTVloY0NKTnl5eGJWOWdpVFNrdmdsTXgtUlgzeXhWRENSdjFfTFhuR3U5N3NZRm9KUUVFVGJUeU5jZkdhOTFHWE1oem9NaW9kUDBoUUdkdWJQLWJHUWVTZlVXMUp1NVU3UTlvbUE?oc=5",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb1Jpd1Y5YmtZaUo2TUJ4bzFuYWd4bHQ1bE84eGc0X1VZWlFzZ2g3RjFQMGh3MUtXUlVyU0FHUURZV3V5ZVRFQlB3RFdrTlNSVkhJRXhwbDZWdnBjdzFzVmxudG52ZUJhaDdfVEl1bkdaSnpwUi1Yc3gxeFVTUHpXbTQwbEptWkhWTEFHai1HdTRhN2Nqbk1sSlFVd0FqWkxJYTAxYm50QzBQdjVCS0x2TF9BbDhGXzRTUjRXRkRSS2xkcTBRbG1mTXV2RXo1Q1UwdW1vSkRMVkVDSEM0dFE?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY29NUGF2MTZUYzA0dHNnSWVkS0x3VTYyTEMxRWxpSVlLd01YRmtlNU0zazhxckpoV2EzX3Q5NWVjZnpzUGVaUGtvbEJZbGpGTURISWZUeHU0MEIyaU1HVzd0bVZDUWdLNHRCUmZoci1HYkdIUi1JVEdmbkJWZTBrUENn?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEQtRGpaeG5SSFVsb3M4ZEhINkFRV2hJbzVFWTMwcGNacy12QS15ZkxFQlZpUF85UkY2dWhqUTdleVVtUXBhR2FMd0l0dnVwQXdXWmRZWkRlUGhPdFVXUWJoOEpYVDBGaEJwTng0d2NyVGpsMno1U29lRmJCbXZqLXJZUjl4Y3ktc2ZEWEVjcHNlY2dtcGZIanB6a1p6cTBGRFp4ODRMVjc?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUY0alhiSC1nZ29jTko3U0VUTmx4WjJvNlFtTHlEcktrSFZ0YllZa0hjYlJDZXVVNld6dzJLT2ZveTl0bjlBYkE4emxvNl9LNDNPWjZET3hQaGhVSk9EYVoxMUxsUWZVUnQzM3Q3WGE3SlVqY1duQURwYkFRb0s2ek5TUDM?oc=5",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE10R1VxQ2p4T1d2elB2UElpYkRPWUVHUDhZWlRLSFRvM1VhczEtYmliSGhRNGVIaG94QVhINDZEeXBySk1vZ3pfeTUwUmRSQUFkXzE0MWxUdXlmaHlUYVV0eGR1dEFnbHpUb0RqbEc0eHBMZVFp?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUhVQkZnazEwVVRYZDBWaExZTVZhTTc2aVVVRDVJSU9hUmxDTGtmc0JPVmhQSS01Q2tFbHpOOC1vWXNBejYzdVllTy1EV3V0bFMyMHJLTnZWVDJWWi1CbnhqZ2N2ajR3d1Itc2tyTUt6czE1ZFVYY0VYc2ZTN0U4VndSdHdQOUFBQ0x3Z3FkTDBrU25yaWxB?oc=5",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZbVhIWGtDUWtpZy1TR2ZaYV9oT1lmTEVTa2lsTXF4Zk84M2t2M2p4MWp5Q29JbWhtWTQxT19SSFEzYWpsMzVfdG8tX28?oc=5",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVWxfQk90WXRtbExDMkF4SEp4UjBscXYzcHItVjJmNXhpUnNVMlVQM2hRcDdUeFQwcHlwcmpHR0F1QVFMclBlZmdhYlBwdF96UDlLelJ1cFhIeDlOMU5BRmhZUmphZ0Z2NzhmS0NJT1MxT1IxQ3dUR1JUdWMyOHdGc2dJbkZhTE9Ib2pWQmNSNjk5Smp6UVpyYk9hZkMwb2ZDWEh4dWg2QnpZUWFtNW1jcDJGcjU3SEtIWXZoLUtiMXRHTmtRQlFHS1ZPQ3g?oc=5"
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVWxfQk90WXRtbExDMkF4SEp4UjBscXYzcHItVjJmNXhpUnNVMlVQM2hRcDdUeFQwcHlwcmpHR0F1QVFMclBlZmdhYlBwdF96UDlLelJ1cFhIeDlOMU5BRmhZUmphZ0Z2NzhmS0NJT1MxT1IxQ3dUR1JUdWMyOHdGc2dJbkZhTE9Ib2pWQmNSNjk5Smp6UVpyYk9hZkMwb2ZDWEh4dWg2QnpZUWFtNW1jcDJGcjU3SEtIWXZoLUtiMXRHTmtRQlFHS1ZPQ3g?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ01hWkJQencyVnZSQ2Z1R1M0NVp5aFBjclZRc1V4Nzk0dEU0WERjOVVqZ2JkR1RKV0ZDU0ZtVkM0S0djaVZuUE9qd3dMTFBfNV9PMENOS0pTbDA3cHF6bXZJRHUwSG1ZQzJtcmFzaDBjQlFfOXJEVDhEaGk2UDdCSQ?oc=5"
   ],
   "recent_titles": [
-    "美股遭遇拋售潮市值蒸發1兆美元，輝達下跌而Anthropic飆升",
     "晨星：儘管11月CPI下降，聯準會未來升息可能性依然存在",
     "輝達執行長黃仁勳在眾議院情報委員會的聲明中詳細闡述全面性出口管制",
     "彭博社：輝達表示將掌控晶片流向並保留所有權",
@@ -521,6 +520,7 @@
     "美國封堵三項中國AI晶片漏洞，輝達、超微與博通股價備受關注",
     "傳輝達與微軟集結科技巨頭，力抗華盛頓可能對開源AI實施的打壓：利益攸關",
     "聯準會宣布升息",
-    "台北時報：美國對台灣關稅稅率將降至13%以下"
+    "台北時報：美國對台灣關稅稅率將降至13%以下",
+    "華爾街日報：旨在將輝達AI晶片擋在中國之外的一毫秒測試"
   ]
 }
