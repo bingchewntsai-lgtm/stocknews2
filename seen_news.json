@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV0F6UlhKQUhXM0xfNDZ4WXk5VGFTdTdva29iNXRTS3dyVHdVUWQ1bER0bDd1bnBYMG9NazRwdUdZTFdGVUFQUHZtSDBIbHlybHZsdDhrLU1Ra0Y1V0w3ZURWR3lxZWd3cEFuSk9MMjA0UHZGTG9mZF9uNG1HSGhhbTVwbzF4NWlwUFJ2eWxBNXdaTk1nYW1oNkNNa2xXTWhTWlpR0gGoAUFVX3lxTFB5RUNHQkgyRUZfOENmNmRWdHQ4U1Joc0Vad0JORmFVQzlnZUZJcVZwLU1DWFlZeVRkWnA1NFFGdXVuZm5pTVNBVUZ3ZHB1UkJIWkFNYjVxNEY0MGJMNEE4bE9xbnV5b3U3TG4wT3hfLUVQXzdtZmFjUnFqNTU5V2t2M29hbDB2c0lTV0hqQWwzQXY5QjhRRF8yNlVkZEFaVkRrRF9QV1lvdQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLW1fVUVHdUFibUZ1cWpIVnd3c1NHVXU3N2VHaTVKZUp6RDZNTFVqTTZxVEpvWFhTNFlqTWhKVnRIZjkxcGxncGkzX0N4M3JPTmVsSlY1UFVaOVhiYnVSTFJkUGxYUVdKTEU5b21iT05FSG1rWk4xb2FGV3cwQnBuOG5KdUQ1VHZ6YlZDdXpQYXNBTFdjLUZWSWJCeXQtY19fMFp0MDZZd25lYjJSZ1EybGFmcjJIdFFC?oc=5",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTdmUGY4d2RZSFFjVlpiclBNVldVUDdVVTB6Vkk1QlFDU3haUV9VZ21zRGRRS0tOTDdqVTlKMDFETi0zT1RNTDFfa2dxUk5GMnBkWnFITkJzRTFJejk0RXVVQllscUdkanlvVWR6Mm5feVlSVG1ra0ExNVd3RHlYVm5VRi1ibEJubTdJcnpxZWNHMkZZY2l4aGJwVU4?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS202ZmRsazFxNHVyTGJBZkxRVEkxTzBCR0dPdDJZeG9SMEowLUZsNzgzVEQySFdwQkpWWVRidVFKYUNQLUJ6bjhmRkNDdk9oLWNITkJJS3VhUDJHRkdCMXRqWjBuWDBkaFZGcXRRbE1rOXZtcUNZN2xMWTk1M0VHZnRJY0Nmel9WZVpBekRSWE9GbDlUbU13d1h4QWRlRWxu?oc=5",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2tnVWN2N05UU0wwd2FfeG9WN0JzMF9uaWRoMU1aS0JEc2MtdUg4TTNFeG1iT1czUHJxMUNKajRxNHF0YmJDRm40cllsWUdCTWotT1hWVFFYRjFmLXNIY3cwTHdDS25lUjVBMVE3ZkZYLVp0LWFieGM2dTI0RjVFTHFXblNWS3hHMFpqbWFiNElSUkszOGxRTXZOM2pnNFFvenM2ZmZDOUFUbnpvWVBz?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFdSZkluUmt5U3hKM04xZXNmSk5NVVVyd19ScnJqY0NIemNFMzJYNmxDTEQyaUdrZDJ2NnBEWEZTNS1sUjFmX1VRMGZtVlpYdWZ4aV94ZUliOWJrSWtXaWJOMk1WN0tkemJkd1BRclViWWxERklUeUI2NHJVaWxBdlpzSWtjUFRmWEZJNHZSdGZvWjUxdXdTOUl3dzFuVTBacTYxZFc5dw?oc=5",
     "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbVAxb3RyU3lGNWdHSkhTUGppUHk1TllvQkNxbXg0cmY5YUpiUjZVT1JmZXc4NHByaEwyRjNtNlhsdHljcFZqRkNUQ1Z5OFJ6NDF6VS1iMXdGUkxHdHZyeldELXIxcmt5UnpVdkZZZFc4c0VHZWIzVU1FbElBdUtaUUZtNnRPRm5tM283TXhYT3JxanNSTmZrbjVTa0lVY3BQMFdoQlVqUkJuY2JGa21UdHBGakhOaFZsSXBEdXN1VGE5OEdXQVFPUmNoS1BaWDV5NGVuSmlfN2JtQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbVAxb3RyU3lGNWdHSkhTUGppUHk1TllvQkNxbXg0cmY5YUpiUjZVT1JmZXc4NHByaEwyRjNtNlhsdHljcFZqRkNUQ1Z5OFJ6NDF6VS1iMXdGUkxHdHZyeldELXIxcmt5UnpVdkZZZFc4c0VHZWIzVU1FbElBdUtaUUZtNnRPRm5tM283TXhYT3JxanNSTmZrbjVTa0lVY3BQMFdoQlVqUkJuY2JGa21UdHBGakhOaFZsSXBEdXN1VGE5OEdXQVFPUmNoS1BaWDV5NGVuSmlfN2JtQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjJ2NlRhMEQxcUhmODZGMm4xZ216OTFtbDVuZUJYX1pFVU1lcVdjV05BRGFXYXoxbFJGS0RSbUpkVHNRZTFKSElzdWdiT2JnT2dWM1doSjdwN0dDamJkand2Si1scURpQVdiRWNVcE9OeldmMXlEQTk4SXBwMmdwM205SVlJNFZ6U3pWUTFtLUJNbC02bHBWeG5PMS1hVFlSWmpoMVpXdFFxSFcyQnE1UG9YSHRFNUQ1QXdoZWt3?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUZpcGdTSzR5SXdxSDR1RmZlSmd5ZFhPbVYyenNxb0FwWlFUc1M2N3A4VzRobUktcVZGZXNrSHEzOXp2Q1YwWmRXQkNkMU9vR01wVlh0eEJHN2Q2N3lXWU5OVC13MTU5NkNRanpWVmJjcWM0UURtWWVBSUxiMmpTWUp1SEtYRFZVOENmSnFCN1JCWEtOZ21UYnNUT2c4cjdvTno5MFNrNElaZG9ZaUJrNg?oc=5"
   ],
   "recent_titles": [
-    "川習會面臨籌備，輝達風波為美中關係鋪上更崎嶇道路 - ABC News",
     "美國封堵三項中國AI晶片漏洞，輝達、超微與博通股價備受關注",
     "傳輝達與微軟集結科技巨頭，力抗華盛頓可能對開源AI實施的打壓：利益攸關",
     "聯準會宣布升息",
@@ -521,6 +520,7 @@
     "深入報導：由於通膨仍令人擔憂，聯準會暗示將進一步升息",
     "傳輝達延長頂級客戶AI晶片付款條件，並停止向中國客戶出售已核准晶片",
     "道明證券：儘管股市遭遇拋售，聯準會預期仍將再升息兩次",
-    "川普宣布與印度和越南達成貿易協議，緩解關稅威脅 - 紐約時報"
+    "川普宣布與印度和越南達成貿易協議，緩解關稅威脅 - 紐約時報",
+    "聯準會剛剛在2026年進行了第二次升息，並預期在2027年再升息兩次：歷史經驗告訴我們接下來會發生什麼"
   ]
 }
