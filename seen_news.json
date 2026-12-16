@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnFYTURNRG9WZ3ZQQllBQnFrbTRVUGZ3dzl6M09DbEozUnFFQmNSdUJBQzc1azRDdjQ5N3MwUEVweTJsLTRSamFyRng4LU5rYUJuMy1WbzVoUGhLdHU1a1pMbVA3MENQeFZOVFMtVTNQblVSeVFJbEFlTmJyaDJULTd3a0w5S3RFQ19SZklPUkhJY00zdV9lQk1JejhjZUNiM0E?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSU9kUl9SNmxORktfTnhRcDAwWmVRekhOT3ZaWFhHVmtXSC1QVzBZMFdBSDhqLU9fSkZXYjFMRFB2REJqMHE4X1drcXNyWWZPMTVEWkhpUXdTT1RPeUFzX3oxQzE1RERhUnAxQWtDb3lkR2xsWmw1RVhUVXBwWjE0Rm9QWVVhc0puZ09pVVluT2cteC16TTRQa25HTXFpRnpaN1lVc18xblJ2Qkh6aVhaNzhzTld3N0ZZUHNXWA?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnhPV1VrRnFUZTFXTklCVnR1NFhGNHptaGlDaldSRXE4dVZoLWJQU3hLa1BtbTd1eWp5RWt1MXF2VExFbXJiM1kxUnZOUTJaTjFxNjNxWkNFMVFxaUY0QkNMN0x1RWlHMWktcFdqSWh1QkM5WlhKWnJxUDlJSGxxdVM1UW9zNlZnTWc?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ibGlEMjJmVXNiZXB5TEpjcFY5YjhISGs5R3BVaDlIV2FOdGloZkFka0ZVVGhUU1VYTjJBbVB3eWMzZi1UTExfemYwakUzZnM1S2l0LW42eVpCUFI4LUdfdjgxblA?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE95Uzl1TjQwbHlwMVFFaGJmblF1OXdwb1RfblFGdkJpOGI2OUdvcnd4TW9XVkxoNjM4Smk5Uy12Z0ZGaVlTVWg2Ymk2RkllYnNnU1pjTUx1WmVvNVh6QzB6Q3drLUF0Y3BGLXR3dkY0ZERObDA?oc=5",
@@ -499,10 +496,12 @@
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQclBHbW54SVRhekVRdV92VTBTUkYtUWNYeTNNdGJFdkxPVjlyaDk2TlYyeFR1N01ITkdOdEg5cDB4RmpadzNENmFUY3dQcXdGbFc0ekpHQ0pYWVViXzltTEJPRV9FRGhXSVZyWWtPSGxfSENyWjB0dHJoU3Z1XzZsR2Y3X3FHcFhsaUpCNkF3eTBUVFNYbHducC0tUjBTUFJVbTBLNk5MakpHSW9LcmE0TWpCOGQxR2xUa1lvWVp0YXRYU29hOWdxaWhhUlM?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTY3emtxamRPMUg3cV91ZlZWOFppSS0xWTU5dkZGQ0dMaTRkTHkybFptTU5QeHduNjBOWFZ4S1BPMGVwYnF4ajdmQlYwcnFPUmpTdEhWRjYyR285WGNfU2tZX3JnTXl0S1kyYmNCRk9ieEdhU1d1dkZWbVRpaEJJaWJCYU0wYWhkbzlBdGtSdlNoZklGRWNiXzdwdw?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkgzMDYwMTRQOHIwS2hMdzRkeVFSRVhpeGZJMVN6dWFTakZNU0RLckc0dlRHV05kMF9YVXB3eFJ4dmpqVVlqNF95Y3QyUE45S3lLOWw4TnNjOFRTd1JXajgwbTJETnNYU05FNzZtTzlkOEJfQVRYRXBndDNJV21QRmpfM2VuMDJSR0pvaWxXa3J3ZzVpaEROYTA4anFTNzBOZWFyeTgxbXpyTnFpN2JPbUJWOWU0ZC16eThzcEhGNTNYNERqVDg4NUtn?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXF5WThFMkZHUG5mSS1YcHlSU3kxVnlWWVFTWDAtTlZTZEtIYnZDTWQ0bmh3X1lMekFyTUp0LVhZNnFubFZUUUJFMmRqaW9hUndTbVVUMjhwZm4xVUxwWmZLck5Pb1p1MGtxdHNHaUNlTXR3TUJMMnZtd3ZpaElxaHZ4UFJQbzQ1cUNvU1BmRjhRWTlIc2JZVHplX2EzR3Y3LXB3b3ZwaWJ5QmUxaUE?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXF5WThFMkZHUG5mSS1YcHlSU3kxVnlWWVFTWDAtTlZTZEtIYnZDTWQ0bmh3X1lMekFyTUp0LVhZNnFubFZUUUJFMmRqaW9hUndTbVVUMjhwZm4xVUxwWmZLck5Pb1p1MGtxdHNHaUNlTXR3TUJMMnZtd3ZpaElxaHZ4UFJQbzQ1cUNvU1BmRjhRWTlIc2JZVHplX2EzR3Y3LXB3b3ZwaWJ5QmUxaUE?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUY2LVFqb0dhcF9reDM1WTk1TFlma1FkU2tuWHhKb25BS3BYZEpxSmdyTzI4TmlCeHltZFhDRUhXS0RCQTJZMkVBcVplOHk0NzllSGpJalFBUUlRb3pxVTc4X1doOXFTYmtfUVRuY2FySVhzcXpsc3ZOcklsTzYtSzFUb1BvajRERkh5SlZKZlRKLXhHTWpsMzIxNGFodnZKaWFTX1RZWTVoUXJDQ1N4dA?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CRENwcmRXeEZaNnZXSjFBZlJFcnhPYjVnMHUwa3pWY3ZZUW5pLUVlRUNBU0Vubmg3UzZTLVJONFp5SEd2ekY4bS1HQjVKR0N0Y3RWN1o3Zmt2bGxScXdRdm5VWGJKdXJpS3JWb05GVGpUWUYwMXQ0RkZFUDg2QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3ZMV2w4UU9tRXlsd2JJb19OUHJHTlJXVlpGbkMwSUctYkdJRlZWQW4xblV5YzJyV3JtOW5jbm4wT3JHbHBYaVRBaWVrbU8wWTVTbmpEbndJNWtMeWs1QUMtN0w1VWlhQmFYbDAxLVgycWU2N1ViNlB4RUQ5R0ZuZGRnTWptdw?oc=5"
   ],
   "recent_titles": [
-    "聯準會剛剛升息，本週五份經濟報告恐撼動華爾街",
     "美國與越南準備達成貿易協議，河內力求避免 35% 關稅 - Bloomberg.com",
     "華爾街日報：在聯準會更多升息預期下，美國2年期至10年期公債殖利率利差縮窄至兩年低點",
     "傳台積電因晶片需求吃緊計畫漲價10%，夜盤股價微幅走高",
@@ -521,6 +520,7 @@
     "輝達股價在不到50個交易日內正式暴跌50%：「我們認為這段艱難期還會持續一段時間」",
     "吉娜·雷蒙多表示，盧特尼克「解除」了對中國AI晶片出口的安全防護措施",
     "川普表示他曾就輝達執行長黃仁勳相關指控與習近平通話",
-    "高盛在威廉斯發表談話後，將聯準會升息預測提前至1月"
+    "高盛在威廉斯發表談話後，將聯準會升息預測提前至1月",
+    "美國11月CPI通膨率因油價下跌持平於3.7%：對聯準會的意義"
   ]
 }
