@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzlZUEZUTnk4MEV0UGxhNzI0VEpVWUtiVmlkOWlGX2xaSlpVY2pHYVRJQXZqMkdzVWFYTnZLQnZ3allFOVV5ZzFfenFMTVd0cnViUkpmWWdaVDJPU0VfQndmbGdUQ3VZb3BpNjdkY3pMQ1N0WlUwdHdIRjJLZWRqMjh2VUJwN3pWU3hXaTlHUjh0OUtwVWNpYXFUUTN3M2p0a1EzcmtYb3RsRVFkNExV?oc=5",
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5DeXdETGZoNGM5MnBJek1uUHRULTBtQmNxU0pEQ0YtcFpqYlhlUUk3cjJybXM3ekpnT2tj?oc=5",
     "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdVpYMDI1SGVuR1pxUUQyNkJTSmhVQ1M4dlBTb2JHMlk5QnZyblRqYU5jR3pZZUdIUnRPWmYzbDUwNnJLX3ZSeFhpbTQ3MmVMLXY1U19ZSUR0VFNsVVJWeDVOc3F1eXF6M000SWlBUXpzdlgtcldLRmppazkyUzRybkx0RmVqRElPZVRvVjF6NHhYQ1lDRjJwUHJwUld1cHZtc0wxMXZCSWlmWERObkVFUzZqaFU0UTFWanE0clpTRzR6eXl2NGY3LVZEa0xOY0o0YkJUOENtR1VpUkF5dkNUSmZadmdQM2piU1plNVJpaFpqUEdzc1dkY3N1dlg4c2MyZExZbi0wX3ZZRkU?oc=5",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkNpV29Db0FfUm1yOTZqZmRuS1o0aG1jWnNkdS1NWEVyMXdYUGNWaUZNdndQY3h6d2tldnZXZ2s4UzRGMTZSYkxaWFJLbFc3ZDRLZy1iZ1ZSWTd6S2hxNHhHcXdVenBNOFFQc1h1U3JTOGc0TkFaeF96OGw0OUdZcUZwSDY1VzcwTDFHcjJIc0pFRzgwc1ZpS3VjQ2JLN2loLUhDSlRoRkN2THQxNW9Wc1RlM2kzQlZTX2t5RGducTRnNHBiZnRvd2sza2JzNF91VnZyN0trdWljZmp2LW8yNQ?oc=5",
@@ -499,7 +498,8 @@
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0NXZDFyQWtGYW1XNWxHWDdYMGNlMVp2MVpjYjJ2cXhLNG9wMllvVHVhNnZqSGI1YlZIWHlXdXpFbGpYZmpRcGpSN2lyeHBVeHRWenRzdVEyOEVWdkc0c0t3SGRlWU1GcV8tNnFfLUVVYkQxMnNqYWJJM2xiR0FkMjFDMjkzZWxFZkxHdU5fUllET0E4WEc5dVdB?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmhzLS11ck12TDZ0WHdkS0hPMVJjVFBSdGNybllDenNiTmtiaFN4X3lXUUE0QnN6SktVMHIxcEZ0TUhpRmNhZEkzMzZ3Xy1vMkQ0ZWdsWkx0Y09PVXRfb3g4Z3lvM09IdndRRFBJdS01cDVmT19HeS1vREZrdUhTYmtmRms?oc=5",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNmlRZjVZcjJKTE1KNHdTaVY2M1M0NUFEU0R2RFRBUXNkVVFVTGRUcExlZ1hfN0JWN1RjN3VjVVF3dVJpY2NqQ2NQOWgzTGFEOGxDeGhQYkJpSmFLUUUtek1LTENNa0FDbWhlQmNId2VRT3o2eTBmUGEyX05uM05aSTBDS25kTXFZU3RvdzBrcmlfMmVNdTdNQ1NDTVd6cmpNUGs5dUc1MHJ6Q2ZtNVVqVmpmN3JyejlNZmxzRkFvYm9lamtVb2hCZ1ZQWmtDUWk1TldnQXpSQXlOOFh1NWpHdEtCYw?oc=5",
-    "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main"
+    "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkcya0JCcFhWLTFMTWVTallXT3lrZGwzVG5wWlVYUzRJY0JlcWZyRWM2Z1NJTFhTcTJheUZWaDZlT1B6X0RlellRUHd2WDFvZ0pNMDgtWFZrMWFwMEgzOFU4QUFEcFR6MW82TUk1ZjVRcVFoa21iQjVhaTFVb2dqRG9mZkVOZF9kVFh4UDMyTVJvSEszM0hIeA?oc=5"
   ],
   "recent_titles": [
     "傳台積電因晶片需求吃緊計畫漲價10%，夜盤股價微幅走高",
