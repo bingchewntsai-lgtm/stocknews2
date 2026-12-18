@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkRhSVY4a0hhZFlQQzA4UzJ5c19jWFd1ZlBOQ3V5M1JGX1AzeERsQ0xQcXFxU2doWDAwNV9kbTVSWXYxa080Z0IxbHVrcjM0NWxyMVl0V2lReVNkUS1tUDdwaTJmbDBrSGZqaHVFcndIUEp5NlRPaC1oLVB6TnhTYy1mSGhCaDRKcjlOMGg2R0doWmVBRXQ0THhuTERMNjA0bkhDUHNNbVFkOXM?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWklibGpmOEhlUWc2OTdwU0Z5OUNjdS1QUE9WSWlacGZucWlTWWlYcndVYzd1Y0FTUHVib3czd0t2REtHTDAzbklmSXRBWmRlX3YxRGRoQUNkVFJZTER3VGI4SUMyM0dkSmFQZWRLSTNJZEFVTUlaSV9QQlA0RVJDeWo4YkF2ZUsxclhZZ2ZCNHV5Mkg5VmZYQ2tSWk5fdHczUkxZbjZxZWM5WWRocmJlX3lCOEEzZGZ2TTZ3bA?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVVLRVVGMnUyOG1WLWpUajYyQWtOZGdRSG9BYjNEXzFCRUZBSGdtN2hxSm9KY0RIUUM2SXVOeFZXRFZWdV8wcTgyZFp3QmhFOExxUHVXbGpvZVh2MXlKTG5NRHZCNllqYTdvUjhQVkFyNXdrSm50WmFBZjUzLVdQMHpaRmVlSW8wWDluY1pCZ0tOUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa3ROS0lhV2JzSjZ4YlVSVGJvcnM5WWlITmdhQUVKTDdUeVYwYUhyX3JZdGdWZ1FNY01qYUxRVEVmZDEtcEZaQ2VIc1d0X1RqZUdOU2w2U1cwT0ZhWXRKUS1LZHRqbkJxbnMxLWNqazBxVWlwemR1MU9tM3picjRGY0dfYXVqSjhZV1hVT3k1MkxMa0p0QzR1Ny1qdUtHYUJYMFpPYncxZzNLeWVGT1hqcldyWlZ2aERSTnJyUTJXYzQ0Q21lbEV1ekhzTQ?oc=5",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVQwVzBxaGZLc0QwRGg5R3FDWWtqZDFUVWJVamowXzBRRWtCU21UX0RQZDg3M3dIS2FMMG1fQ0ExY3VrN3RvVklzNHBhMTRrelUyZnlGSUNtWFhjQ09haUQwaGN1TTNpRVVoTjcydllMQTZaalpES0VzOW1tYjVYeGppT0dqczlkUnlRX3RaOTRZRG93djJCSF9TM1RSV1JuWkNnNGtoUFd6ZlFiU1c2Sg?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE1STk5LV0V0RW4tZ0FDRDZ2dDRkRjVfbV9hbGpfNGF4RzdwZzRxZEFWeEo5aC1wVFpPbUlMSzh3S1o1VTlFY0tLZ3dHN0VIdzdTdXkyQVk3S0I5TjdLZ1U2SFN3Vjh1bHF0MUJpeGxDZw?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmNZNy1UNDBMWlh3a0ZJSzdXT2RKVTV1S2xpM21FTk9zUUFPX05mY0hTQnl5UnVpX3gwdlU1VTZzTUFWLU1PdF9PaDl6bWs4NzNEUUJ1V0M2REx1UkR0aXY4TWdGOHFHb240UE5YMHlrY2ZCeHhEdzdjdThFNUdVa2VFM214SC1uNklwVTRHMV9DU2lkdEY0MEk3cFJZSDVudkk4MHdwV1dRRW9ybl9KYlNUaXRpVjd2cHhocWtqVQ?oc=5"
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmNZNy1UNDBMWlh3a0ZJSzdXT2RKVTV1S2xpM21FTk9zUUFPX05mY0hTQnl5UnVpX3gwdlU1VTZzTUFWLU1PdF9PaDl6bWs4NzNEUUJ1V0M2REx1UkR0aXY4TWdGOHFHb240UE5YMHlrY2ZCeHhEdzdjdThFNUdVa2VFM214SC1uNklwVTRHMV9DU2lkdEY0MEk3cFJZSDVudkk4MHdwV1dRRW9ybl9KYlNUaXRpVjd2cHhocWtqVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdHNtS1F4UXhfUmJmSzlOWHpwVzk5cnJUOGRlVjFxLVl2cjZIeTFHMHRoTjBFM18wUGtGUHRiTkdlYkpNWVNXcWtLcHJHc2RzS2V6SGpnM1dsRDNwM1I2c2piaXc3TmRSRW5mRElSRHlVdnFuaFVlcjl2UXZiNHFJbjI0VUpVbnRaT2Q2ZVBWMVNpX1RtemFodl9iNVJsRC1JRW1rbA?oc=5"
   ],
   "recent_titles": [
-    "川普表示他曾就輝達執行長黃仁勳相關指控與習近平通話",
     "高盛在威廉斯發表談話後，將聯準會升息預測提前至1月",
     "美國11月CPI通膨率因油價下跌持平於3.7%：對聯準會的意義",
     "美印臨時貿易協議：印度將面臨17%關稅，但在五年內購買500億美元美國商品",
@@ -521,6 +520,7 @@
     "美債殖利率曲線趨平，市場反應通膨與聯準會升息",
     "紐約時報：輝達醜聞驚醒沉睡的國會，促使其採取強硬姿態",
     "在輝達醜聞之際，川普政府將Megaspeed子公司列入黑體單 - 南華早報",
-    "霍華德·盧特尼克希望輝達在AI晶片中安裝GPS等效裝置，若流入中國則予遠端關閉"
+    "霍華德·盧特尼克希望輝達在AI晶片中安裝GPS等效裝置，若流入中國則予遠端關閉",
+    "川普表示他希望能解雇聯準會理事麗莎·庫克 - 華盛頓郵報"
   ]
 }
