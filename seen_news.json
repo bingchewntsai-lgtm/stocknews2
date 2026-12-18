@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmUThya0s5VDZZZjNRaC1pb2JvbUdHTkp4SmxhTzhsbXBKOXFiRE80UlQxNHRraThxcUt0cDUyY1lzOXd6T2c2ckEwaWhEejE4eXJPRElJb093ZnN5NGptMGpNOWJUSDV2UWJxbDk3bFVMQy1XU180Tkxn?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcV8tLUhKN3dUbkg4clRSc0pKcTNRb3ZSUGxTTXg0WFpWV095Sm44azNVYWtjeWdGQ2N3QlNPeUVFbFY3TGtGT0xwQzJDdk1mY1c1YmFiN1NqWHJZZ2ZYTklMYmpkSEI5My1UbVBpR2Y4dWtPdVMtSFk2eDVWRWRrSkpubW9lQmktSEkxNUktcmM2MS1lZkRSWXdISHN5bDJnRlg4?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkY0eHRaZHpSeW1oS1hnMi1MSVJQZG1HQ0ZoZ1F0V3BBT256a25nUmFET2tHbjhSdnFwdEFVdjF0YTQtYm5NWl9kUzF0STZVQVVYX1dTY3FKMUpRZkctbk42U1pDTjBqRXlQbFNHWU9xM1VzNnNEU2VpM1RnT0Z2R3JmVEVEUjhVdDltOVdoQVpkSEoxT0xRcGpGc2M3dl9TVmc?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa0VRZnhYWGg0ZEkxLUptQ0plc1VCUzZTaXdtTTdZNU5zdDFZbFpkU1U5cWdyVVlQSVR0dTVOLWo0SHd0eFNGUEdINkZHN2MwMi1DZUZmM1lJT0ttLUZYT3I1dlBtWk5FblpocFhIQXRuV0xkblhGWGg2Y0NBUmN6QUV3R0ZHQTFqNkRlU2ZYMHZ6NWdyUVJsNXE3Q0VTY0t0YkVSa21nM29yMjVOSXQwaEVrSGhiZm8?oc=5",
     "https://www.wsj.com/finance/investing/real-estate-investors-have-found-a-neat-new-way-to-offset-tax-buy-a-carwash-299b4e3c?mod=rss_markets_main",
@@ -499,7 +497,9 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnhxaUVuLXlac3FLZ09uN25ET0ZWS1FZNzd0a3liSmZwalJvaGpkaGFyX3JmejZqSk0yc1NKRVkwN1g2eENlX19lMEk0emc5ejI2dFhKazc5eUFXMVZBaFpOMEVTUUVkWkg4RnNib3JtRkx4WWhBdnk4aVJ5ZmtmZ2Q2N2Y0eDFJdmVSLWZqcHBLenJaaGJvaHFSeUF6UHlTQlJHeEZoTlZ6MWZpNnlF?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxSjlBUFhsUG9iQ09BcE00VW4ycXl2NHppRFNNRXRoaXlDdndnUHlxR0lhRkw0RDRoa0FsRDhxbnpuaUlNNXZ6S3hoYng0QXNoR0xReHBEa3dBX1U?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HWUlEdzdGMTB4V1BnTDY2cmcxc2Zyc3FoT2hNeFFpM1hzNHpkWjIyUjhhUXlyaFh5Tk12X1BtZnctLTJzWExoLU80b0c1NC1FYmFMbkMxNEdIMFNHanh5WDhSUHRFR2NkdmJiN1NuSjFnQlNIamgtOQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTHNIZWNBZlkxUEFEaG5iRjNWa1FEamJ0bkR4MmlGbk1hMm9DVjhENHBtaXB5MGpRWGFUZThOSXptd2NXRHRRWWF3a3dJdk5iQzhoZXIzUnZGX3ZHcjR1WGtoZnpGQkF1T1dhenVDaGNNWUtNZThfUEpmZkg2UUVYeWtiYmlYZXFaaVR6dEdXVGRpanByYVVDdEt3Ui1DblJUd3dwOG9WRlJxdEN0U21pT054alBYRHJnc2ZhYi1TVHdTS1JCNEN2aEVsQWZwQ0xTcDdR?oc=5"
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTHNIZWNBZlkxUEFEaG5iRjNWa1FEamJ0bkR4MmlGbk1hMm9DVjhENHBtaXB5MGpRWGFUZThOSXptd2NXRHRRWWF3a3dJdk5iQzhoZXIzUnZGX3ZHcjR1WGtoZnpGQkF1T1dhenVDaGNNWUtNZThfUEpmZkg2UUVYeWtiYmlYZXFaaVR6dEdXVGRpanByYVVDdEt3Ui1DblJUd3dwOG9WRlJxdEN0U21pT054alBYRHJnc2ZhYi1TVHdTS1JCNEN2aEVsQWZwQ0xTcDdR?oc=5",
+    "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMExhMmVDdjZqTzI5RzVGT3JkWmY2cktHOTlBNEs2b09wUlQyRVJ6a3F4VzIyOUZZSkJjQXZQZDR0S0Mtc3VmYnNjWXduLUhIWC1tNE9zNWd2NzVSdUlTclZkdndMVHFySGliNVRZOE82b1Nuc2M1WXhWSzNEVmlvTkNNdmlhQWtFYU1YNlZPbnM?oc=5"
   ],
   "recent_titles": [
     "傳輝達延長頂級客戶AI晶片付款條件，並停止向中國客戶出售已核准晶片",
