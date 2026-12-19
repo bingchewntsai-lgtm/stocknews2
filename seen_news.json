@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUnkyeTdyVWNhcUhKWUYwQ3pvMjVvUUVab1lEU18tSEhhakE2MTlLcDlNbFpwV3NZbEMxRlhOU3lxU3BCRm1Gckd5amsxNnhUNUc3dXcyNEZYY2xzTExpZlI5OGdJZjdoaGNTM2w4WWtRcUZMaWc4NEF3d096WVNCQm1sVlpsUXVoRC1TSE9pMVNaRi1vTGVaZll3VWtjX0hUaHFUQTdVSWhHR1ZJVkUtakZnSnpWYUhYYWlJ?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHp2cFExZklxc0FTSmNnOTZaRnExX0swTVJYaGpualpIUHRWNlRBbjB4RGw0TjdEMWVkSzByUl9wczJyck5HQWFGbDNrUlZqSzE1X3BodEo5d1ZOd0RMMGNCRzY5bS1jNm1xdWFJNjV0Q014VlZ2OGlxNVJqQVhHbXFzbDNhcHE1dU1PMndXcFVOTzU0?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2tnVWN2N05UU0wwd2FfeG9WN0JzMF9uaWRoMU1aS0JEc2MtdUg4TTNFeG1iT1czUHJxMUNKajRxNHF0YmJDRm40cllsWUdCTWotT1hWVFFYRjFmLXNIY3cwTHdDS25lUjVBMVE3ZkZYLVp0LWFieGM2dTI0RjVFTHFXblNWS3hHMFpqbWFiNElSUkszOGxRTXZOM2pnNFFvenM2ZmZDOUFUbnpvWVBz?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFdSZkluUmt5U3hKM04xZXNmSk5NVVVyd19ScnJqY0NIemNFMzJYNmxDTEQyaUdrZDJ2NnBEWEZTNS1sUjFmX1VRMGZtVlpYdWZ4aV94ZUliOWJrSWtXaWJOMk1WN0tkemJkd1BRclViWWxERklUeUI2NHJVaWxBdlpzSWtjUFRmWEZJNHZSdGZvWjUxdXdTOUl3dzFuVTBacTYxZFc5dw?oc=5",
     "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWgyT0ViSUk2TW9LMFFvZzAyaW1Md2kxTXZYQ2VWMmZxM1lDRzB2U00tcURmdnhfd0FHMnZTTklYQ2tRZWR5amM0Yy1rY2Fna1JnSjZVcGFCdWRQdFF5eXBCeVA3RVlvZ09xSUFDOTJYZExvdmZfYjhJVlFGWGEyUGIxVXFSajZfdVY4eWlNX0pFYjNUMHo3bklsQ1JHMTEzM2tHTS04cFZBeFN0M29rb2Q5NzE5ZzBV?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWGptbTRxUkNlaXlmcUJ2QzhzdHRiSnNLdFVlOTF2V0xtVWliclRJdUJaVmZGS0RUWUlXcTU1Mks1Z1Rxa3NlQTFOR1hZd05mRFotbVJOd2duUENrcVhLUkxpVzdIaTZsNXNqQWJ5bmFVWmJqMUN0UTk3SkJuYnpCd0RsTnlLUWF2aURwbF9SOENCTm9fTkVJXzRlck1pNU9aMnVPQWFscDU5bW1lTkc0?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSVlBa0dnUlZVQ1VVVExWTXMwS3JFSnFmWnBNcFUwa19ZNW9LaWU0UFJReVRLeEdidVBSYmFfc0drMk4wYUZGeGJ4Y0VCX2hSSnFMRV8zYkROT2xQTTQ0NFdKQk1ST3UtbHVLbEh4OGJZcEFMQ2xhWHVISmVZLXNvZmhxazlrTFA1RUZYandsTUstSi05em55TVNUUUl5ZU5DWmtrUGoxNEM5TFd0c1R1NjJhREhua0NCT1hTWTVBQVp6QQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSVlBa0dnUlZVQ1VVVExWTXMwS3JFSnFmWnBNcFUwa19ZNW9LaWU0UFJReVRLeEdidVBSYmFfc0drMk4wYUZGeGJ4Y0VCX2hSSnFMRV8zYkROT2xQTTQ0NFdKQk1ST3UtbHVLbEh4OGJZcEFMQ2xhWHVISmVZLXNvZmhxazlrTFA1RUZYandsTUstSi05em55TVNUUUl5ZU5DWmtrUGoxNEM5TFd0c1R1NjJhREhua0NCT1hTWTVBQVp6QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcVdObXZ6Q3poTzVka3l6VU1tNm05X2ttQXNtTjQtVDJtLWlJRVc3dERrdDVvUTlhM0lOWkJPYjlrZjNWUFBjTk1jbTBFV2kwNUM4RlRVb2VXeE9MRmtCUVBZYnI0c25QMVhIUlREb1ItUVZIeXZvMW96ZWhRWDlTU0ZNa001R1ZPWkFpbmw1aEYzZVBxZWhVLUtjRHV2X0tENG5CMm1oV1pJV1dqWlhScFRlakRnZHY1Tjh0eklvdUVKeHV6d185ODZDdVFJeEt2b2UwQWU1aHhCWURwdnJ0UHVVNjctS09TT0RhaHpRUEk?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXJFdXkwTkFvSFJMenRSQmV0UnE5X0VjTlQwUDZEYUQyZE9sUzRkcklzZVpDX3BXYk8xTDVCMFlzeG5VdUYyMXc1LVUwTUJrUG9UT21EeWJ0dHU3d001azNiODl4R3QzUGNobGpWLXlORWFlN2doUHZvbmlEMklHSnFzLW10OWk5OXo2Q3VlcDFLZGJCYWF2QndGRzU?oc=5"
   ],
   "recent_titles": [
-    "美國11月CPI通膨率因油價下跌持平於3.7%：對聯準會的意義",
     "美印臨時貿易協議：印度將面臨17%關稅，但在五年內購買500億美元美國商品",
     "Anthropic正洽談採購價值170億美元的輝達晶片",
     "國務院電報揭露輝達晶片流向中國呈「系統性、工業規模轉移」",
@@ -521,6 +520,7 @@
     "在輝達醜聞之際，川普政府將Megaspeed子公司列入黑體單 - 南華早報",
     "霍華德·盧特尼克希望輝達在AI晶片中安裝GPS等效裝置，若流入中國則予遠端關閉",
     "川普表示他希望能解雇聯準會理事麗莎·庫克 - 華盛頓郵報",
-    "台灣將調查遭美國列入黑名單的企業，涉嫌走私AI晶片"
+    "台灣將調查遭美國列入黑名單的企業，涉嫌走私AI晶片",
+    "聯準會調升關鍵利率並暗示未來將進一步升息"
   ]
 }
