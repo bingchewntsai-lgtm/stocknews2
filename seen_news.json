@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2FYcDhUU1ZqWTY0T0VZQ2pGWjNVQzh2c0IzM0k0QlZEUE5JbXJLVXZGM09zSHpnX1hlZDRMVzJqd0dzUzFqOGJfR2UxWmlDTmRtM3VDNk5EUFJZRnM5RXFiQXItZmlIZjMxZG85LXZ2WXc2OUVRY0NaN0hkTnRPYXYza1FmT3E1R3d4TmJQSDZKSWpHX3NIbG1FNWI?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmM2OUk5ZGtlZ2VZa0xrUnEyTm1BdFJMcDVCT1ExQks0V0szQy1UcWM2cDE5VWM2Umk2cnJaWDl3RlJOeG8xT01UWXUyU3BuZE10Ym5RRXJiVkRfYWgxV2lCNTdfU0ZFeE42V3dqdEpLZTRUSzhGOWdzU3h6MHhlelplZURWMmVKNGR6SDNsWUo1S1h5UXlqaG9XMmo2MDdJaGNWejJBX2tBSFpfeVpabw?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXdjRUhTZ0VLSnNoRndCLVRpaGlXMWZwQnN6blRjTldsejV6eEM3Si04THlDTEZ5dFZvN3VGWWpBeGxYUDk4clY1WTh3Rk1vc3dsVFVCX0paVUtUNlQzc1NXLTdzYllTS2ZyYzRXRGdLNGpiMkI5cnlIdnNhRUFYUGtB?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFpmYmI2c2g1cW82VFZOaTJ4VnNUc1JLNlQ0NnhMM0o0R0JCMldqNGlBczdtTEVkVjVxQm1aMDEtb2h0OEpYbWhEWWpwQTVaTWRvUzh2Vl9KZFo0MTJJQnh4eUxuUTkzQ2dNTmdRNHM1U2NnVHhDakFabnJDMGxLUDhUd0M5TTJzZ1ZjVkF6LVFjVVRiVHpfQ05CMVdJbWdOQUtKb3M2TEdsN0ZVWTNR?oc=5",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWll1NUJqUWdFaGk3Q2w3US1rRFRlMFdTazJSZU15NnNjbnRkSWE2STh0eG9YMHUzRkNwR0M3N19GNERCbjM4Y1NoUDB5YzJ1d3pYRU80WThxQkJNbjF5Wk96SThTRkxTdUJhdkM1ejE2R1ByVXJpcEEtLWU0QTJXbmVNMU1Xb1ZZOXZwTkhhS0M2aXFTTG9KcS1UWXBmdTd4bjB1TC1WMmVuR1o0a3Rrb1lKWjdhMTg5VHdQZg?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNU3ptdkc4Sk9wMFBBNHJUWThmaGQ2Q1QwcERqZ1Q5b2NVNE5SX1F2V0pCUVE3RUNHT1lMa3lMdVRwM2lNYVVGVVlhbGFnNUFlS1RseEdUQjhWeFNsWjJnRXhBaVZsZm8zdHgzZGFfYmhqWkY5azkzaQ?oc=5",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnBvNnNEZXVCU3B0SC1KVXNrT2RWT2ozaXFpLUFiT3lEQzlycWNzUVpKVkhseFl0T0pEYXhrcERnZDUwZURScFF6TlBZRXhMVzF0SloxRmZiSTZOUy1Ia0RNbHZpUkZzRXFfa0VIOVkxMXdOaTNXRDNnWUtPNDU2elJNSDEyTTBKdTctOXpMZ0pOREJqU3o5YVFYbzU1SWIxeEVYQ005VGtyQXJHcUpBWVBZQUJwM1RxTnBRTEhjZWFCYTlfQmlLeGlPNA?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDZuWkFZcEJHQXEtTGVOWG5wYzQ1R3hRT3FPZ1BBVEpTZy1Yb0V6amRNYzFSWVhMQ3gxdFZDWEJDb3FrVnVMQkxuV0FqLTJpa3FIemV1N2lsWjFFem5sNUk1cHpXbER4Mjl3dWVsS29NZ1BENzUybWF2YnNsTnVDQmJlZ2tYVVh1Y0l3S1J6V2Vwdks5N0VaLU1pVVBrUG4zU1ViWmFTTExWMVBvVW8zajZzbkEyUXpyQ0FRXzRfYktja1E?oc=5"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDZuWkFZcEJHQXEtTGVOWG5wYzQ1R3hRT3FPZ1BBVEpTZy1Yb0V6amRNYzFSWVhMQ3gxdFZDWEJDb3FrVnVMQkxuV0FqLTJpa3FIemV1N2lsWjFFem5sNUk1cHpXbER4Mjl3dWVsS29NZ1BENzUybWF2YnNsTnVDQmJlZ2tYVVh1Y0l3S1J6V2Vwdks5N0VaLU1pVVBrUG4zU1ViWmFTTExWMVBvVW8zajZzbkEyUXpyQ0FRXzRfYktja1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc1ZfNGZ4NmVOSDVObDdXeXJUTHJXTkFrRjB1RnBOR1pJamQ0SjhMNzdWN25ENEVJeWZ5WDZvWnc2ZzN4Ul9vZXYyVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjZXZ0Zpb0RUQmNzaW15Ni1VNW5pY3dlWFdQYVo4VU9sNVZka2pQWXdoQmFZZ1R1eFFNS2h5bWFQZElIdWdjVjNjYTJ2ZEE2bmdXakpiUFBtQkMwMGlrYjQwaXo5aEotelBXWFBwMFVrZ2RjQ1NialJremYzX3drMlE3dnE5UGVMdHYzVUphbE1lNzN2Z1VKdV95Y1NzOVNpekRUaw?oc=5"
   ],
   "recent_titles": [
-    "高盛在威廉斯發表談話後，將聯準會升息預測提前至1月",
     "美國11月CPI通膨率因油價下跌持平於3.7%：對聯準會的意義",
     "美印臨時貿易協議：印度將面臨17%關稅，但在五年內購買500億美元美國商品",
     "Anthropic正洽談採購價值170億美元的輝達晶片",
@@ -521,6 +520,7 @@
     "紐約時報：輝達醜聞驚醒沉睡的國會，促使其採取強硬姿態",
     "在輝達醜聞之際，川普政府將Megaspeed子公司列入黑體單 - 南華早報",
     "霍華德·盧特尼克希望輝達在AI晶片中安裝GPS等效裝置，若流入中國則予遠端關閉",
-    "川普表示他希望能解雇聯準會理事麗莎·庫克 - 華盛頓郵報"
+    "川普表示他希望能解雇聯準會理事麗莎·庫克 - 華盛頓郵報",
+    "台灣將調查遭美國列入黑名單的企業，涉嫌走私AI晶片"
   ]
 }
