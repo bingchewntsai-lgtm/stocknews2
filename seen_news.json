@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFdJSmYwbnRJY0UtR2djeTZTbmRSc3JWTjRJLW5yNWRMRHJkRXhWLWlKOUthMEhoVFRxQVIyUW9OYkpHNkFFVmxJT1BvYnRqUmh4QkdCMFhtWElsaDZQRDJ5NHpEQ0hVVGpRVElibjJyLUlLcTlvb0wwT1k2WFZ5RUd6YUpGNjA?oc=5",
-    "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUklfSm5XSl95cFlDYzBhbkN6QzVqWWdjV09rcHFwZXdrajg1UEdTc1NHQUNsZGNnT0RNWUhjZHBLOTJXdEVBSW5Wb3ljV2pnajNoaU9ueDlYNVFXUVpZMEdwdWIyU2p1aTY1c3pxOG9MbWpPd21yd09WTXdTSmY0ckFzN1lranhzRm9hYTV3QnA5SHp4NWtKS3VVS01waC1HUzhWNTdLeTlucTlrOGlCQ2ZfemRWWjhRbzJPdTJUdEtWQXhvdE55Z1dkS2gzQVdMM0lYeHlHaHgxRDZBN0xqTnNGeXFkeTUzOHJrV1VpM09mTkk?oc=5",
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GV1UtTTR4bUtabzFSX0U0d0VpZk91Rk5DcXpfUVcwTlZ0Z0ZUV3pqU2c5VDhSWEo2Tm40?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRi1WbjBLbjRSUWxPeVNEOFlTenBTSXdjbDJXelduVDJQamVkWm1mU0xtaWd5QWJta3c1dEQ0OUJPVHJkc2kxYjZ6eGNXaXBwTkUxYkNYVGVBWG95OS0zZTRXV3NXaWk2a3lhS3hxMllXbWFOTXZMNWZ0dkcwX2VzbUVPbjRCVk54dzJiV1lVWWZnTmY3YklkU00zQm9ISFhWb2E1MnBLSmtPdXk3UUQ4?oc=5",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGpuZmhoTUR0ZThIaFNkdEk4R19aQ3Q1Mkg3XzRWYjROZ1dObVhyZkdFZUg2NERCa1dhWDdtb2NDQmw4SmhyX0hOc3R5TXZiaFA1c0h3eGVLUDhFOERfV2tNcXFYRVZudjVRYy03UW1IZ2tWOWpmOFp1SWZKUkYwSHRZVEZWRm1rRFdQTnY3SUNVeTNldUJORUZpcTk3ZmplYXNsMUd0cWNBY1pKZFlGd1JpeHJZeHFJanoyNzlOY2c2NjdKOW9jNW13Ul9tRkVXOGhBal90SktRcjBfbEkwcw?oc=5"
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGpuZmhoTUR0ZThIaFNkdEk4R19aQ3Q1Mkg3XzRWYjROZ1dObVhyZkdFZUg2NERCa1dhWDdtb2NDQmw4SmhyX0hOc3R5TXZiaFA1c0h3eGVLUDhFOERfV2tNcXFYRVZudjVRYy03UW1IZ2tWOWpmOFp1SWZKUkYwSHRZVEZWRm1rRFdQTnY3SUNVeTNldUJORUZpcTk3ZmplYXNsMUd0cWNBY1pKZFlGd1JpeHJZeHFJanoyNzlOY2c2NjdKOW9jNW13Ul9tRkVXOGhBal90SktRcjBfbEkwcw?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ25pYlFjQnZoZ0M2bmNxakpTUVk3OUdqamdGbEUtOE5xUUdlQlU5UExmX0R4MHVrOGc1NGxCVF9ibTZqMi01LTF1N3VVTWxoell2MEFPaF9BMDdUYlVMbUt1cUZDOUZTX3JUWWJsMk96OTgyblNPUkU5ZEpYalZfZmQ1UFFpdVVsajZLYmJTWGRqaldnaDY1OXIyRXUtdzVtMk5pR2JGU2hrbk1iRE1zbW9RRHROWFlWd1F1Vw?oc=5"
   ],
   "recent_titles": [
-    "川普表示他希望能解雇聯準會理事麗莎·庫克 - 華盛頓郵報",
     "台灣將調查遭美國列入黑名單的企業，涉嫌走私AI晶片",
     "聯準會調升關鍵利率並暗示未來將進一步升息",
     "輝達新規定強制AI雲端業者追蹤GPU實際租用者——此舉旨在打擊中國遠端存取，並恐導致出貨延遲",
@@ -521,6 +520,7 @@
     "美國參議院通過更嚴格的AI晶片出口管制，增加輝達（NVDA）的風險",
     "甘迺迪談出口管制變更：『這就像胰臟癌一樣嚴重』",
     "美國參議院在輝達風波中全票通過晶片法案",
-    "在輝達調查事件後，美國國會急於收緊AI出口管制"
+    "在輝達調查事件後，美國國會急於收緊AI出口管制",
+    "輝達（NVDA）公布AI晶片營收分享機制，同時參議院通過出口管制"
   ]
 }
