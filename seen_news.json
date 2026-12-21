@@ -1,9 +1,5 @@
 {
   "urls": [
-    "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT0NXZDFyQWtGYW1XNWxHWDdYMGNlMVp2MVpjYjJ2cXhLNG9wMllvVHVhNnZqSGI1YlZIWHlXdXpFbGpYZmpRcGpSN2lyeHBVeHRWenRzdVEyOEVWdkc0c0t3SGRlWU1GcV8tNnFfLUVVYkQxMnNqYWJJM2xiR0FkMjFDMjkzZWxFZkxHdU5fUllET0E4WEc5dVdB?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmhzLS11ck12TDZ0WHdkS0hPMVJjVFBSdGNybllDenNiTmtiaFN4X3lXUUE0QnN6SktVMHIxcEZ0TUhpRmNhZEkzMzZ3Xy1vMkQ0ZWdsWkx0Y09PVXRfb3g4Z3lvM09IdndRRFBJdS01cDVmT19HeS1vREZrdUhTYmtmRms?oc=5",
-    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNmlRZjVZcjJKTE1KNHdTaVY2M1M0NUFEU0R2RFRBUXNkVVFVTGRUcExlZ1hfN0JWN1RjN3VjVVF3dVJpY2NqQ2NQOWgzTGFEOGxDeGhQYkJpSmFLUUUtek1LTENNa0FDbWhlQmNId2VRT3o2eTBmUGEyX05uM05aSTBDS25kTXFZU3RvdzBrcmlfMmVNdTdNQ1NDTVd6cmpNUGs5dUc1MHJ6Q2ZtNVVqVmpmN3JyejlNZmxzRkFvYm9lamtVb2hCZ1ZQWmtDUWk1TldnQXpSQXlOOFh1NWpHdEtCYw?oc=5",
     "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkcya0JCcFhWLTFMTWVTallXT3lrZGwzVG5wWlVYUzRJY0JlcWZyRWM2Z1NJTFhTcTJheUZWaDZlT1B6X0RlellRUHd2WDFvZ0pNMDgtWFZrMWFwMEgzOFU4QUFEcFR6MW82TUk1ZjVRcVFoa21iQjVhaTFVb2dqRG9mZkVOZF9kVFh4UDMyTVJvSEszM0hIeA?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeXh0ZFhsbXg1YXM0Z2ZtckxlRm9FT1NTbU5wb19MeFNBRWdFN2d5dVlWcU5DU0k2VTBzS3QwZExtck0zOWJYMEVnbnlkY3Y5WGF4Z3oybUFNQ09Zak5LdjFvN2FhYnlYNnBLRE9VUGtFV3JJVXZOeDcwVmY2NnM0VjVBZ0JTQ2hxSC05TW9wQ0hvWHA0THc5T0QyMWZVSTFXNWRWUA?oc=5",
@@ -499,10 +495,13 @@
     "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcXVPdE0yZVlfYVU4ampsY1QzLW8tWFFjRkkxRTN2WjFLRVVYVE04bHo5ZzRpQjBsN1B4dFFrRFM4NENvYmZlOTJHUkJVQUZCT0p3V19hN2hRbjdQVi1KZUdtOGZWdUFTUHFwVlJwaksyTWoxb1Jfb3A1M2ZnREZNbk4wMHZyTDczT0FpT3hSLUc5VXZFZWI3RXJ0Y1NXWmpKOWZWTHZFS2lvaEd2R3ZrODM2WjVOVDRFSV9yenhWeU5EYTM4WC1aREJWWE1PMndvZVJOMnNCODlMR3ZjRENUeElNbXFvdnFuV09xYl9ibXJyZFREaHJIR0RsZ0lNbzFGUVo1OA?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VbUIxMmtyT3BzYWpsUGdOV0U3c1l4XzA4WE5sNE0wMlhpQkUxenFSdUk0d2dKdVhoYjlzbDFFRlpIM1ZqWnU3bllkNEZmbDZkeFBEMm1ZMnpyMDBjbW5WWDA1SFdTUThQTjVrTExvcjBGMXhG?oc=5"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VbUIxMmtyT3BzYWpsUGdOV0U3c1l4XzA4WE5sNE0wMlhpQkUxenFSdUk0d2dKdVhoYjlzbDFFRlpIM1ZqWnU3bllkNEZmbDZkeFBEMm1ZMnpyMDBjbW5WWDA1SFdTUThQTjVrTExvcjBGMXhG?oc=5",
+    "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmlwMHlKdWpYVTVCQmxWekwxaUtEancxaEprUFpRLXB2S1dQVmp0eWFRWmZaUVk0ZkdrQmlJLWh2R1pCczhCYWVyRmFhZlRXNjZyV3pTSWJJTXNZZXlYbGNnUl9FbEx2UWEtRHd1Q3ZoUkpKNDBjc0RIbkx0TElRTTJydlpYa0RSMUlfOEF0SENMVHQxY3ByT200cjAzNFB6TFc0dGhZNG1xN2g3OHdFaDZfSTVZbjBzR1htZHNEY2lTQ1pi?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlmbFE0TUhaakM0NDJPeVBtM3hvWTJfa3cxWEY4Y1RjY3JkUnpRTFlnc3VUcDlsYmtpczZlVmdUNHRkelRnWjVJeHZqUlEwUW1wRVBMUXJIRG05UGpubG1tNEprODdNWmJkYmRGOVhCeFVoS01TQThfVlRucnR4RkQwZ3hSU2FwSUZydjlaMG5CQXFNQXJ2dm1wMTRLU09yaFc4SXVEemZFbkRoNUdwSjQzNEJPOG4xUnVxcU5Bd2lQdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVVpXQ0JMWElwY2JpQXlvVXZDb09FaHVzVVdaenh4a3NOMWRoSVdGYjJCV3lTSzVQSW1tOUZmSm91YUNzOGJZVVJYZV9HZU1HVUsyVU1SMmMtdXQ5WExRaERqWlVvT01ScmxDeDlFR2I5SFpoblZIaHVLWEd1YkhQM2pvVDUySTVlTVN5azhPVkRYd0RaaFFhbGlFc3hwUmNTeEU5bmJXc0JmQQ?oc=5"
   ],
   "recent_titles": [
-    "經濟諮詢委員會：11月CPI通膨凸顯聯準會升息必要性",
     "川普表示高層官員在公開互指責後，已解決關於輝達中國晶片出口的爭端",
     "消息人士：美國司法部就涉嫌AI晶片走私調查向輝達發出傳票 - ABC News",
     "聯準會再度升息，預計2027年將再升息兩次",
@@ -521,6 +520,7 @@
     "華爾街日報：輝達透過合規捷徑與替代方案在中國賺取暴利",
     "聯準會：人工智慧反彈重燃升息押注－德意志銀行",
     "聯準會暗示2027年將進一步升息，川普則批評鷹派貨幣政策",
-    "中國如何就即將到來的AI晶片限制向美國進行反擊"
+    "中國如何就即將到來的AI晶片限制向美國進行反擊",
+    "華爾街日報：輝達透過與中國有關聯的公司大幅推升東南亞銷售"
   ]
 }
