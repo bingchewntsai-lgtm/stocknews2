@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.wsj.com/finance/investing/the-madness-of-markets-review-the-psychology-of-investors-5294923b?mod=rss_markets_main",
-    "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeGZnY2d6YUVnNk4xZE5YOGNXTXRPN0ZOZzVScTdiUVc2VmUzbFQ0N3ZyS1hHRDVGRUZnajktbXVBcDZULUNaeVBac0RNSVJJX0ZwQVJ3LS1qTzg3VDFvWWZ1aWkxUUE5UjRzQno5Vkd6emZfXzE2NUM3T1JPRGhxVzlzRC13bFgzQ0hDS3NrOFBNVENYeTNwSUV3c0xuVlJaZjYyNA?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQzZiODZsbTJRdmNhZXZFWnlLandzWFRiTHVaZXQtMVB3OG9NTWk4ZjRTRXNzZGlXQjJndkJOUU5ySVp4X1pJMkJ2eXVVeE9ybjV3dGdpYXVTdXdNVm56eE84LS1ybHdqRG05ekl0VHd6MW43QUNFY3otc09oTmlwYkpZdlh1bkdRTU91b2JMa3NQQjViamZuWTVSdVFqZkZvcE1Ua3lEenROczN5?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeFhmSkwzaDhiS2tSdHRXcXpZbThsQWpsV0hxLTUtYVpoVjBDXzVIRDNfM2hOLURHTDE5cU5Mc1hDMlJTOTZiaU8zRVNzWnI4RFhWel92X2NjZHhDUGJzYy1aQXEyeFd3VnYyNDNHTjhhanE3djZkRDZkdmNjNzUtekVWY2duVzlHb1U4b2VwSlI0b3p4eHBUb1MyTzFtTU1Nbk5xV3BGUUNxUXVJME5UWVBocTdpN05kRHcxNjJJSXBJR1E?oc=5",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYndPYUlQWTBuajJkYkRpbGtFU2dVb2MyM3M1ck0tRVNPNUU4MnhnX19VbURaMEttbTIySUtRVlBLbUFxTHFSM1FBWXFXdVZEemJ2TTJKQnVrOUtRN1E3dUJQQUdYaGE5SkVYbGw4RTY2ZkJSM2N6SWg3c0VSMXhISVB4T1FGUExWeDdqcE1PNmhRY3UxWnhlUjJTWDQ3Vzc3YTdyNFlR0gGrAUFVX3lxTFB2TEM5SDZVeTExUVMzbVJzX0RTSFhPZUxFVFhVN05IYU9ZRWJpelY2a3BoYVFTVkkwalFYYmZaaG1yNWhuMUo5aFRJcUMwOFFuR1BoQWNaQkJXeXdfX1NuV1ZlVnBXRUlxZFRsQWhaWElFSEY5dXduTWYwVkNQb2JCTDhYVG9CRWJCV2tiWjZyOGx2RGpzNnMwNXh5dzU2Y3hPdGlYQjI5cTRlSQ?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzRnUwSFRiZEdUMTl5YjJlUUduZFZpOElrSmVIYW9KZldXMElTS05lSlAzSFFWcmpGZDN0QkQzTFF3WkJYelE4RldmYmFhbXlLVlhXOEprZmJqTS1vV3FvQkpPbk1fOE95dzJxWnFRRUhSN2JrLXZaOEdlMA?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQlBxTF8yVHZXZC1CdENMelR4dVk4ZTJyUW8yVHdoc2tuRVJuWV8tYWkzU3FqdkE5RUhINjhiZ2tGOU05VlZLT083c2xDQUtCYVo2dTM0TjYwTjZfRG9QRkFOS1FPZmlZd05ZQlVGMUx0TmF5WC1kMFdjSEMwb3ZWWjJNZU5kX0hadkh6Z0dubGo3SmZ6V0lEQzlkODQzQWM5XzVGMU5jdHlpWHZYRHVfbDFSR21UeHM?oc=5",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZGJoQjFiQzNxa0RfeUZ3MzZSVm1BQ2xiZTBsN3lBX0FLb3ZpZTdzakNfT1JLTXloSkNMdTlYcktmbGNtWVg3d2t5ZVIyaXowS2wxZXlzbms1OUlieHBTTHRhaDkzQXA5Z3U1eWxkWnZjTWpfdFBTeXJMVmtPa1ZkYklGNVNaMWgyb0NCNzlsbDlHelRQbkNjWmVjMFpTNWdScUxmY2t4WmdOSlNEUlkwWFBtS2VnY1N2RVN1azNuNFpPUXo4STVhc3RVWHg?oc=5"
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZGJoQjFiQzNxa0RfeUZ3MzZSVm1BQ2xiZTBsN3lBX0FLb3ZpZTdzakNfT1JLTXloSkNMdTlYcktmbGNtWVg3d2t5ZVIyaXowS2wxZXlzbms1OUlieHBTTHRhaDkzQXA5Z3U1eWxkWnZjTWpfdFBTeXJMVmtPa1ZkYklGNVNaMWgyb0NCNzlsbDlHelRQbkNjWmVjMFpTNWdScUxmY2t4WmdOSlNEUlkwWFBtS2VnY1N2RVN1azNuNFpPUXo4STVhc3RVWHg?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5"
   ],
   "recent_titles": [
-    "聯準會自2023年以來首次調升利率",
     "傳輝達董事會「無意恢復」黃仁勳職務 - ABC News",
     "黃金預測：聯準會決議與CPI可能暴露美元強勢的極限 - Forex.com",
     "美國參議院通過更嚴格的AI晶片出口管制，增加輝達（NVDA）的風險",
@@ -521,6 +520,7 @@
     "美國公布CPI後，美元跳升至21個月新高 - Forex.com",
     "在輝達醜聞之後，眾議院將對AI晶片出口管制法案進行投票 - CNBC",
     "2026年12月美國10年期公債殖利率再度回升至5%以上",
-    "眾議院通過AI晶片出口限制法案，送交川普簽署 - NBC News"
+    "眾議院通過AI晶片出口限制法案，送交川普簽署 - NBC News",
+    "獨家：隨著輝達受挫，英特爾贏得中國重大AI晶片訂單承诺 - 路透社"
   ]
 }
