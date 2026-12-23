@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjZXZ0Zpb0RUQmNzaW15Ni1VNW5pY3dlWFdQYVo4VU9sNVZka2pQWXdoQmFZZ1R1eFFNS2h5bWFQZElIdWdjVjNjYTJ2ZEE2bmdXakpiUFBtQkMwMGlrYjQwaXo5aEotelBXWFBwMFVrZ2RjQ1NialJremYzX3drMlE3dnE5UGVMdHYzVUphbE1lNzN2Z1VKdV95Y1NzOVNpekRUaw?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVERCMVRhamdtUXpZcC16NzRyTThQUXV0X1ZMcWlJbW1aSVVKSlNmOHZoMktiUDJEWUZWblZjTXhoVTEzUXVlU0pvalJEekFEalpjbm9vRE9INHZpQVdjcFJPaUhFV196U2s4YnVaODJBeVpVZDRSTFVyRnJnR1hSOW9XRnhXdUMxRXlDVnp1aERSbS1PYzNmaUotSURlRGdEWm1MdTdnWi1WZ1FUUmQ2LTM4bk5yUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lteVQwekc0WV9SUm5NRUtRRlBrQWtTZEJGZVlRZ1B4N2hDM0xrMGNTWlRKam5Mb0RlcVVCT2swRlhsVGxFYUE2TmRzOWVpQTdERUwyaWJRaU1la2NFMHAxQWIyU093TlVSMWRYNHU2eE1oQm4yMU5xR0F0ZDZYWmt0Rml2SjB5QTUzWGtBMXd1a2VKQlhwNmgtcEJhZw?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0NPRE5rQzcwTW1lV3UzdUN1SENVdHYyMDFDc05Edzd6eXBkNlhiajVvS3VJU0E0YWZQRTNFdlhVaGNJNHU5V3lTRXNyQzZsR1Y5VENOZzFFbDQ0S0R4VXlsSjVBaF9QMEhZUEJ6RmsxTmJBVnVRRnd4OUJ2aUwzRDZaZDNBOVhOQU44bDdQQjlpUDd5S2FsSHpvQUphaHhXS2p0LUlrLXlBMVZDVWVQSm5FakYtUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWgyT0ViSUk2TW9LMFFvZzAyaW1Md2kxTXZYQ2VWMmZxM1lDRzB2U00tcURmdnhfd0FHMnZTTklYQ2tRZWR5amM0Yy1rY2Fna1JnSjZVcGFCdWRQdFF5eXBCeVA3RVlvZ09xSUFDOTJYZExvdmZfYjhJVlFGWGEyUGIxVXFSajZfdVY4eWlNX0pFYjNUMHo3bklsQ1JHMTEzM2tHTS04cFZBeFN0M29rb2Q5NzE5ZzBV?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
@@ -499,10 +496,12 @@
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWDNvUHgxMFUzeld6RV9FdTN2dnd6Ymx5RjdxM09YRXZHOURuRlpUandKanpCUHBaTllNaWdkQXFhMC1NUldhdFdwOUdQdzMxZXB0ckJVR1R3eHBPVl9sOHk5blRuNHVKdTNtV0dDQjdjSkd6THhGekxyRjFoRVVjd2lZVlktRXFxNEw5c09MeXhtUW9CQW1kY1FDS0QtNWJjb3VWOFFEeG4zaWNMc3ROcmxKQmlhZw?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGpkbU5JclVBbFU5TWhLelVvaW44Q1cyLTZsa1J1Q0g4d2xqQ3d3SXV1U1NCX05KamtfX3dwT1NrZzYtUS1oRlo2M09nSHVVUjJLb3N0RmZ5eDlMUWtMcEx4N0Rwam5QN211Y3hMU21xUm5sbEZTdktKSTQxY3c5MmRmc3RpcGg3SVE2MldMQnZIYUE2elN4Zmw2bVh1alRSd05Z?oc=5"
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGpkbU5JclVBbFU5TWhLelVvaW44Q1cyLTZsa1J1Q0g4d2xqQ3d3SXV1U1NCX05KamtfX3dwT1NrZzYtUS1oRlo2M09nSHVVUjJLb3N0RmZ5eDlMUWtMcEx4N0Rwam5QN211Y3hMU21xUm5sbEZTdktKSTQxY3c5MmRmc3RpcGg3SVE2MldMQnZIYUE2elN4Zmw2bVh1alRSd05Z?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSUwwUGZKc2FRaHVDbHZqeDRxV0htbU12czZqS1VWTFM4bVh0MlZoM3U1ckY5c2s1alZKdC1fMTRMRU1vNGhmT25yWXRzU3VNeDBTdmhYMk9hdDBMQTY2VnJyQ3VsbmxZcWl5b2hSR2k5eV9XLXFXM1VZcGlsVGVCclFxQ2JyLVU?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQkJZSkhmWnJod1EwTFRPVTBRQVpuTWdsYUVPREd0aUdVcmowNFdNQkQ2NndVeTRuMjZUOGpqTjNzSE9jR1QzS1lyRzNFVmhkaVdOQ2ZOODMzLWVyR1RjR3ZIWGttYkpUTWZYTV8tTFdzcmRSMlNzNGdkSmFPUjc4MDBRWFQ3RlhqemJuSlZLWVRXZ0QyS1kzcEx4WU5sRjZWWE5CRElKazR2QXJsai1r?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb1BmTEQ1enZnbUdFRUtQNUlEZzQ0YnNmZ1pYOWdDSHVDM0o0dEZoWXRwZzFVVzAxSlE4bEVtRHJjcmhBMDNiQTFjVlNhYU9Ta2c0RGZpWWF2dTVaalVlYmVJOGZsajF0cmRpTnJ3VzJiYW5yNmlmLUdFRnB1dzk1U3FMVVVhX1k5?oc=5"
   ],
   "recent_titles": [
-    "華爾街日報：輝達透過合規捷徑與替代方案在中國賺取暴利",
     "聯準會：人工智慧反彈重燃升息押注－德意志銀行",
     "聯準會暗示2027年將進一步升息，川普則批評鷹派貨幣政策",
     "中國如何就即將到來的AI晶片限制向美國進行反擊",
@@ -521,6 +520,7 @@
     "輝達2026年高達700億美元的投資狂潮 深化AI企業對晶片商的依賴",
     "股市日報：美股期指微幅上揚，但晶片出口法案仍籠罩市場",
     "美國全新晶片法案恐將科技戰痛楚擴大至供應鏈與盟友 - 路透社",
-    "傳馬斯克的SpaceX將採購高達2500億美元的輝達晶片，但華爾街尚未慶祝"
+    "傳馬斯克的SpaceX將採購高達2500億美元的輝達晶片，但華爾街尚未慶祝",
+    "上月物價攀升3.8%，高於聯準會的通膨目標 - Sun Sentinel"
   ]
 }
