@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wYVV6RUt6VFo3SFVQWGRTX2VFbzVDRS1YSHNyV2NmYnJLNTFRa2E0TGVHVDZWOTNlVFJxbFBOREhGN0pIQVR1dXpzUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWtYVmdqYmRFY0ZYZmRNbWZsUlRBa3ZrUnFqdE5pOFJiSG9QczAxSGJpVm5BczludkUzV3FRYjY5WllDRU1JaVNxUDRaa0dTbW1BbTV5Nm1mRWlXaWJlNGc2emJLcC1XNGtVVmhzYURiNGt3bUJadnJCM1ZsbVYyRFVBMU5UMkduOXYyU1M4QkkzQXJFTlV3OU9VUm5RRkRCdkU4NWx3?oc=5",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSEhoUFBYcVNCSUg3MXZIa1RBUDZUSDFQZXoyTE5Xc3VVMWI1NGFsZVZLcG04bmJHNFJkemlRNEZEZS1nYXRaVDRpM29qMzR6SzJBTWJ5YW1qd295SDgteXBlT0ZVMlU4YmJ5LUl6ajJTeHpBYXhIRjFsbmtPZFJXUUV1RnZfYUVwQ2l1NlRoc1NFMjhGNEdBendnc3I?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54SkQyVWNjMGliYU5YeVBid2RyYzZKX1NmVXlHUFZzVzBSNVJKTXlkSEVNNVR0eGp5VktkZDJYRXc0em5oQjEyc3I3Q1ZySXZWSTlBWjhwUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03ZXNTcG5ocGh2Q0Vsd0RvNFpabkJYdTl1N1pXWThtZUUwbkdqVHVKTzdhTXI3N1VidUNSRFpwMmp3ck9iLVdDWVQxNXBaSGFSSllobk51MA?oc=5",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuWVdzYlF6MUlvN05pZHZ4TGJtb2JEcVIxM1Y5elZ0U1hFMGdTMnp0SnMzZEFvVVk1R2lkYkJWY3hwLW4waFg0NXZSc1BGZFRfWWk4M2kyOWJKMXo2NTVtazA3b1FSZ2JsRG9VeUFUOW1HSjNXSlpxdmxxMVV6T3JjQThPTURFenk2ZTlydXBVbWZTUQ?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnhSOE1TWDJ2azR6Nk1jdm9rT1B3d1dPb3ZEczFwaHMwekZuamFnUW1PRnNFdncxWEk5X1JQOG04QXlKMDJ4WHN3UHlvZTZWdnZSUGFCTVpLVDNYZzFQQkpnX0R4NzA3akNYSkIxRlNxcllhajhBbF9pZm1fekJhLW1QOWE?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGtiSEdTcjYweWdxbTJzSWhmVmJlQURmTFdwMlFWaURBNFgzSDA3QjZjZGxQeHhxcWRpc0YwUnhaQTJneXgxR3FfeXZkUTlwNVVnV2dNTkNZeDFtN1lzN3lCTjBLYXlHYTQ3YzExNjg3VENCUG5EZlFCODNsNnRXVmJjN3QxQzBRZjJyUEt1WE8?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTk9DR0hxVUFIQk1GZjg5NXNtVWt2c1J4cnJOaV9FVjZuZHpVWERLa2pKNGlodGhGWTk2dlo4VWEwVmZsMnJLUVNqWklIT0k1V05LMGRsd0tpRFJqUnlkSDBHbnhjM0FzaWhHaWRDdnlsc25SYjVkV0E1ZS1nRUdWWWkzUHlWV3NhQmlSZTlxRXY2WHRPTDVybWVRUFczeFozUWhmM1I0aWFZUjY3QkZJYTlLejg5R2NnS2xySzVoMkNETW1tZEVhMEtqcE9qRmc?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODRNZk0xRmpuTERpM0lHeHN3My1MeG1YX0xJeW1KVTVQMEdjOEIxZDZKdjJfMGJxenduXzdvQjJDSy1nS2ZqZ0JXMHNnNFl1N0xfcFlzS0twZGNhMXJ1LUlQdnlMM1c3LXMzRzMyTG9aNlBteG9reENaMVk5SmRfSTlHT29UWno0VkxTVGlXX0VQMFp4QllNRkpjODE?oc=5"
   ],
   "recent_titles": [
-    "聯準會：人工智慧反彈重燃升息押注－德意志銀行",
     "聯準會暗示2027年將進一步升息，川普則批評鷹派貨幣政策",
     "中國如何就即將到來的AI晶片限制向美國進行反擊",
     "華爾街日報：輝達透過與中國有關聯的公司大幅推升東南亞銷售",
@@ -521,6 +520,7 @@
     "股市日報：美股期指微幅上揚，但晶片出口法案仍籠罩市場",
     "美國全新晶片法案恐將科技戰痛楚擴大至供應鏈與盟友 - 路透社",
     "傳馬斯克的SpaceX將採購高達2500億美元的輝達晶片，但華爾街尚未慶祝",
-    "上月物價攀升3.8%，高於聯準會的通膨目標 - Sun Sentinel"
+    "上月物價攀升3.8%，高於聯準會的通膨目標 - Sun Sentinel",
+    "川普政府表示，美中雙方已同意將貿易休戰期延長6個月 - PBS"
   ]
 }
