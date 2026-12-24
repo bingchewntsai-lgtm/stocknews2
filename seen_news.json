@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU5uQTlRYjRJQTJxSFFTQzd6NEcwV2RiZnNERnh4MkIwVW9HQkh6LWszaU84bmdFakJ6LXZuMEFHdlViQ01nUHhESEJ5RzNsZWtRVWdvMTF5MUJuZDB6Z3pQV1lXQS1la3RhWVJlTjdldW52aWlmMnhyVXVwM1FYc0lBRUxneFNKVkRYaNIBkgFBVV95cUxPMzU1SS1RTG9LZWRqS3c0b0swSHVrbFQ3Z29EdU5ZMUtJcHYyd2RkTkkxd2NOZV9VMEtPNFZqdmhUXzJvR2dTejZlaXRMckRueEhvZGV3UUk0NWdORWlFOHdFc1ZXVE9uVmhCYzZWVzl4Y2dOU0plM2dESDE3V1pSV3c3Njlqbm9nWmVFQUNkY01jdw?oc=5",
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeVNMWExTNU5OYi1pTEk5bFVZd2RNQWRXSkFlMDNiYTJLeUFJQTl2N2ctZUpIOUlRakdpRjFPMi1EYXVEM3Q1U3JzRFB2b1Bzb2JZWjJkaWFDeTU4NWxxOFhKMjNpbmZrNmFHWkpkRHJFXzZfTzVpUG1OWUQ1ZGpaSWdOZ2NQM3haUmc?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWRiRlk0NEdWM0lGWmNXZWpJOGdtZ1poMTBvLXY1UE45YTlpZUJ4UHZsNXlIQWVaU2FWNzRaYk5wdlNjZ3IyQVFQcnZwWDZXV1E3Tk9Za24zenZzSlFLNjV2MXZXb3Y1eDZaN1had0E1THZTOFFjeEdBRE91Z1E0TEdBX0xXczRETlJyWVZUYw?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOUldteFNGYk9FX0h4Wnc1MDlLNzZjbjNhXzc3X040cVFNQUVQemZpcDRBemtHVjcwNy1HMjhnM3BMQWdNTGVqS2plRU51dF9BSGFwT2tNMzZGVjhtQ3V1dl8zVkVhUEYzcXRqS1huaGJaWjZ2V1hxbXdQU1FUbGRKdHpRcHpQQ0lEQm1BSnN2RnpodlN3LUdwUzJvYWo2UQ?oc=5",
     "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaEpabmsyVWVDUERlcjI1RjEtMC1nX1JQMEozTHNjcW9LcjdSX2wxd0I0MjNOX2x5U2ZudWNrMHhTbWxtaF9RZUtkMm9nWWFQTUxONi1CXzZ3X0pUd1dQZEZpUDlqVHJfWWxhY2JDUjBEM3RFMURKakxtNmtPNU5LRV9sQWVwQkZsM1pucnEwR2xKdVgyUWV4aERzeVFkdTdkdEJTbU9taElSazBwNnpTSm1tSnJqME1IdmQyd0ltMWxIWHNmV3c3UHE5NEdYSUhmYkhKeFFmSlpHM1ItZTBwMXh5eHAzWFlxcE5Mdl9pcHk?oc=5",
-    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb2cxTmlRLXBqV0JYNmRmZHc0aFNoXzFHSlljYmUyV0RHNW14S0VZTnUzV1FPTms1Q0lyalZFZnU3b0xVVmJobm1aUmVFN0dFMEowNXJRY19aUzZadDB3b1owS3gwQjczbWZBTV9RVDJJellkekVzOHh0cnpTdFp4Y0x6UHNNU00tWWZzbTg1cEVnWUo0Q1lWNnhLeHM5NzdZR3A5OUR4c2M0NWNLZXM5UjU4ZV9UMTkxemhWZGFNQ0d2U1VlNzJCdkVUS0E0amhJV2hBZkFIRTUxVV80X3p2Z3E5MA?oc=5"
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb2cxTmlRLXBqV0JYNmRmZHc0aFNoXzFHSlljYmUyV0RHNW14S0VZTnUzV1FPTms1Q0lyalZFZnU3b0xVVmJobm1aUmVFN0dFMEowNXJRY19aUzZadDB3b1owS3gwQjczbWZBTV9RVDJJellkekVzOHh0cnpTdFp4Y0x6UHNNU00tWWZzbTg1cEVnWUo0Q1lWNnhLeHM5NzdZR3A5OUR4c2M0NWNLZXM5UjU4ZV9UMTkxemhWZGFNQ0d2U1VlNzJCdkVUS0E0amhJV2hBZkFIRTUxVV80X3p2Z3E5MA?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2EwUGtBVUM0SlBPNHlIWGZ1aTROM2NabnRFVW5ScnR4ODVKSFhldGlrNkotQ3VEZTdVNlZmOElGVERrOHlPcndncWlOX2s2U291M1cxRFZsdld1SGxHcjhRMWhMSFlLSnpBaXd5aEd5d2hIX3gyWWxQYUJMLUVvRllMYU9qcXQ4b0FFUE51eDVFNUhMS21lejhtVU9BR21PVnloWXBsSkRVVnc?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
   ],
   "recent_titles": [
-    "聯準會暗示2027年將進一步升息，川普則批評鷹派貨幣政策",
     "中國如何就即將到來的AI晶片限制向美國進行反擊",
     "華爾街日報：輝達透過與中國有關聯的公司大幅推升東南亞銷售",
     "美國公布CPI後，美元跳升至21個月新高 - Forex.com",
@@ -521,6 +520,7 @@
     "美國全新晶片法案恐將科技戰痛楚擴大至供應鏈與盟友 - 路透社",
     "傳馬斯克的SpaceX將採購高達2500億美元的輝達晶片，但華爾街尚未慶祝",
     "上月物價攀升3.8%，高於聯準會的通膨目標 - Sun Sentinel",
-    "川普政府表示，美中雙方已同意將貿易休戰期延長6個月 - PBS"
+    "川普政府表示，美中雙方已同意將貿易休戰期延長6個月 - PBS",
+    "儘管面臨報復威脅，川普仍將簽署中國AI晶片打擊法案 - 路透社"
   ]
 }
