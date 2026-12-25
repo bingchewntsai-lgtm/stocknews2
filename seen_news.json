@@ -1,6 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmFRSmpiblJWN25iZTg2MEJUdE9GMHRXYVJfRC1LaEtYRjZVU2RUOWZBTlcyLW5DQm5BQzhSX3FxcUJSdl9zbnh6eXBRSXd0TXpjcTNHSjI4dWxJS3l4TlE5Z2o0SjU4SzJjVnEwM2RvM3ZEN1VvNE8tVUJlN2pLMHVSSHRMREZWNVJBWGd2S2hEY0pwZXQ0aFk0a3JPYzd6SFdlS1hiNjNfNGZ6VjdNemNsREp3enVYeFBr?oc=5",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlX3RodDNkamV0dThmdUhqWUw2c3FwZE1TQmJfTGFsejhiRjFUbWt5SVFVU2J4R1c4N1A1bWpvRkFmZ3NHOFUwa0d1aDdvQmliLWczZkxvdjRlazc0QlgxWkdIMDVsdGYxd2lWQ0I0T3cwQ1p3VDFCS1A0TWpGZw?oc=5",
     "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcXVPdE0yZVlfYVU4ampsY1QzLW8tWFFjRkkxRTN2WjFLRVVYVE04bHo5ZzRpQjBsN1B4dFFrRFM4NENvYmZlOTJHUkJVQUZCT0p3V19hN2hRbjdQVi1KZUdtOGZWdUFTUHFwVlJwaksyTWoxb1Jfb3A1M2ZnREZNbk4wMHZyTDczT0FpT3hSLUc5VXZFZWI3RXJ0Y1NXWmpKOWZWTHZFS2lvaEd2R3ZrODM2WjVOVDRFSV9yenhWeU5EYTM4WC1aREJWWE1PMndvZVJOMnNCODlMR3ZjRENUeElNbXFvdnFuV09xYl9ibXJyZFREaHJIR0RsZ0lNbzFGUVo1OA?oc=5",
@@ -499,7 +498,8 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdU9SaWs4bEQwc2VmejNMZGtsWkxfTXE5NFB0aEhpS3FOc3R0OE5aZjRPV2ZtNDR0b0tLQ04tQlRoSXA3MWlmbjFKWlFuQXNSYTdwQUdsU01SaWVCMlRyVFF3dFQwVG5hLW5IZVg3cVlocTJDT2kyVFhyNFRiQm91Szc5a2NDcnBqQWx3ZzU2UVJZUWktRFZBSXVfTk0ya1RaV2xBc3l3?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBsZmdqaFpkQVdOUTRsR3lSU29mY1BralA1LW5wZDhHQTdMZWk2SE9pbllHSUxMcHhJZUNhYkZGR2hrZXZZb3ZFWjhoY3ZZcnJIaGVzRDJzamhmeWtwNkZNRjdmTGd2N3RPanZUNVpCRkxJQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdm1qN1l2c21iWVFCYjdQNmZaRXd0NHBwT1F4S1QxTHBwZ3JJSTE1OVRXMkVOdTRVNVVfZ2JpTzdtbDhHcGJtLURfU2FjYk8wcFFYNDhKXzJHZDJEVlR4a2RwSmM5bWI5bFdWbzJ4RFBSR1BvSUVrQ0JJa2thN3RHZ242VjFQVGxTOHZrV2Z4b1dDQzNGSFhmNGZ3SE14b2Q1QmZHWDNnX0V2M0RjWHZIZFFEWDZGUDVj?oc=5",
-    "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main"
+    "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWsxVUFIcTFmOURYcXB2WjJzZjhVSzRKbXk5UVBDMkNSR0tGNlJnZEgwSHhDY1oyWGJ6X0lTUEMtVEFNNHBDREJUS09oVXZXQVlxMUZUYkJlYklXdkFhNXNDTVVLZGRtakJVYTVDek4xZzlRMEdHYi1TTm90Szg1TlRyTmk5U3dhTjBUTXNMbTB2LUtPTUhvYzc3c2JtSnplazRuV0VNZw?oc=5"
   ],
   "recent_titles": [
     "美國公布CPI後，美元跳升至21個月新高 - Forex.com",
