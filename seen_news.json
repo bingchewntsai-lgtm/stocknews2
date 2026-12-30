@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjI4Qno0OEFTY3JEclZlZWtlSFEwZTBCY0hzdERPZ0dxRHl5RnZQWHFmM043V2dNV3VyVllPREpJYm1BcmF0YU1QcDRmbS1QTlhWS2lmNTdIY1k4YnUtdW42QjhpeDA0bnFRMnQ4b1l0ckZfaHc1UlFQT05pTE9uYlFxdzcwY1B2U1FDNExrd3VLSGVQb0tz?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdGw4cy0wTWNpcm53RnNDWlVOWFo3UzdJQ0pzVDZ1X05kYjVlQzhqUlA2TXlNNmtwNHN6bGZYVmlwSVh0elBTdWdiV2NiMS1oS1BKUUJsdFdKNUx4SjZtT3RIZHZuNUJ1a2VKeHAxMmNSN2Z6VW5lOGhBOWYxeS1MUG43eEF1MUVxSS1Dc2dHbDZ5elNyczIxakxiX2Zmckdj?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xRWJkS2VXcHN5RW9DeWdUMDczcUtQNVhYWFZIQXp3alp5Y2xvb2N0enZQX3BmdUlBRHp6WXVtZ3Y3MU5teEozU285aWJOWG5GRDVUd1hZSG4?oc=5",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGxVQWNTQTZ0XzBqOFFGQlMyWlF0NUVhZVIzQmdQM2x0WEhrTlpWaUQxWHp6VEdTN2wxN2JSRmlVMGFfeTVZanZ6czZGTk9DRWczWFlwdkRIYm9NdDh1Z1BvejROZVF6al9aaHFzNkdwTWZGdWllT3lXMjV0aUtHbXRZYXp2TVBDOUVYN293cGdpQ1piYWF2eG9YOWFLTlhrN3g4c0VsYWJrV3lCUldyQXdxUHpJVnc2UWU2VTF1ZHE0QQ?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTdxcXcxaVZndGEwRVZLY3NvaVRReUxDTUU4WXZQcDZtU2RFUC1sb0hnVkpVZWQtRExIZFE4UjVPWWtxdHB4Z1ZMd1kwbWtMUlg3OFlYN0pjRXFnZ3ZJSkdncUF0enBIVGZiSGdaUzNTYzRzVWVhc1JTWi11MEhSYWRpcFd0emM?oc=5",
@@ -499,10 +497,11 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbkZDclZzd1ExQlhRb0lvbTEzLXhiQnpobEdyOWtVdnZHNXl2XzRTMjRtZzE3SmtKdDM1b2cwYjFqSFk1bS0yOXVaMWVCUzQyMnVDeEZwYmFKc2JtVjJURlh5Znk2MmVUVklGak5ianZ1b2xkcDFxdWdSbF94NTRCLTFDaWNURHBEcnNVeTYzbnZtcVp3TWprVTRnWTR1dk0?oc=5",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4Qll6RFVqY2lCU3NFZGMwNk82dHNoTHI4WHFvaS1NbDZQNWxxNUZOUHZCek1BMzE5WTRUbFY0bGFrSXlJcFZybjN1R3BYaUswWUJVX0ZKSDRNT2drbWQ4?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeWhhZzJzQ2haeFN1NndNZzNDWG1tVFFWYmVJYTVKS045ZTRRLWhwX3ZNRUNfSEY0SU5OYVVXZk5CNkp3cUVDTS1rOEJEai02bnlQVHpWS3hDbENWRng4WXViRmgwUm8tRDZpSF9WOHJwTFM4bUdYS0tvWGdPcVVvRjM1MWFZVGFPUmZZZEpQaEhWV2gwVmU2NVRMV2NFRTFx?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1JERF9hemdoekliN2xQOUEwdk5saFFEZV9tZ0pKWG1XUGVIejJGcE9fSnV2OHBybl9VZUhfR2JfUzJMNDlwR3JzNkg1SFJYak93bWFyZm5oR2h3WHpmczRxTElqZmZ3d0ZtTTNKcHFDaC1lNU8xN0JXMk4zMDZTdjZwODN1T0MwbG0zSmVabVJxWHRteC1WMHhxZjdxYUtfUWJwdA?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1JERF9hemdoekliN2xQOUEwdk5saFFEZV9tZ0pKWG1XUGVIejJGcE9fSnV2OHBybl9VZUhfR2JfUzJMNDlwR3JzNkg1SFJYak93bWFyZm5oR2h3WHpmczRxTElqZmZ3d0ZtTTNKcHFDaC1lNU8xN0JXMk4zMDZTdjZwODN1T0MwbG0zSmVabVJxWHRteC1WMHhxZjdxYUtfUWJwdA?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVmpYaUhkbXdodGg3YkhRZXBtVDV6dU1DcGVRYXFWcE9kQXFQZ0ZjS29BMnBvdzJic0FjYVFJQlhCTlZwUDdkWUhzWDRzbG5MMmNIOHFrbGY4QWoyeG4wajF1UXhOQzgyVVpxclZhQVZSMkEwZFFiTkNlRTJ2Z3J1WkxWSmhya3Q3ZUs4MjNaRDV2TTV1S3pvaGFkdDV3ZFp6T2c?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1Q5ZTdfZUczWDhsN3dLN2R0MFlub1VYZS1UZ0ZPc2taaUJ5UW50dHRscW9RQ1oyNGRqYTZOZDhjS2ZLQ0oxc0ktNVBXSG9Wd0ZPWE50d1g3OHBqaWFjeVVxdFZCM2xoSVJTYmtfY0hoZWt6WUxVN3lZVjNxdDA1TFRROTNkUnJNMjZrQklIdTNjeXJNMWk3WHRSaDZkSjFEU25YY2tNVEFqSktJOExFXzBn?oc=5"
   ],
   "recent_titles": [
-    "別期待信用成本會很快下降：聯準會預測2027年前將維持高利率，救濟延至2028年",
     "美國CPI數據公布後，美元指數飆升至21個月高點",
     "美國參議院在輝達醜聞後加速推進AI晶片出口限制",
     "美國眾議院在輝達聽證會後通過收緊AI晶片出口管制的法案",
@@ -521,6 +520,7 @@
     "川普冷落AI晶片限制並稱台灣是中國的一部分：背後原因為何？",
     "TradFi新聞：美國10年期公債殖利率邁向2001年以來首次收在5%以上",
     "台積電創紀錄的資本支出預估顯示，1.4兆美元的AI資本支出狂潮將延續至2027年",
-    "美國10年期公債殖利率突破5.07%，投資人等待聯準會會議紀錄以尋找1月升息線索"
+    "美國10年期公債殖利率突破5.07%，投資人等待聯準會會議紀錄以尋找1月升息線索",
+    "報導指出Google預期明年AI晶片產量將追平輝達水準"
   ]
 }
