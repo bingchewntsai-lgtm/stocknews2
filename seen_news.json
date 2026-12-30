@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaldmeEZWYlRPd1p2SlNOR2Q5ckVhbkZ2NnNEQktMODY1eWliX3FnS1pnN2hoSnRkd3V6LWZXazk1d0ZZT1lGMDJiaUlKT3UwZU56d3hQREgxRUhkdkVyblNNU3JtR0YxR1B3bkRsUnlEM1JuWlUyX3RqVlE1V2xlQ1FGMS10UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rendPc1pHM2VSdWtONXVfN0o5MTY2aHVuZE1LUUMzWklDOW9nLUhaOEVwalZwS3o3WEV1Q1BpVXNWWjFmdGoyWHkza0poclhyMWZ3d3UtVUxKRFdMaG0wcUFnOTNlenU2ZC1ZeFhUTGZDQWx0NmlBUGlFNA?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOajQtbEFjbXZRSHFvVDNLTHhjVXpZRV9nUDFXb3REZHlRVUM4Q2I4TDZOOVRKQlJaYWI0WDlPTjlHWm5oVWxleUNFSDItM0Y5VW9BUUVyeDZoajItc3g0ckZRSnFNaFcySHdVWTUzenBDaDZXQ3RtaThycGJEQllVcndHTG5NR3ptTXhFeExEVWhJb0dpZzZDVzd6NlQ1QUdfR2RrQ3FvdjJYTDNmMVBhZTZ0UlM?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVAzUEd0QnFxc2JQbzBORGEyWXZNUHpPcUY3dlVUYW9TUm5VYm9kWnl6ZGxLR3JGdUZVTUJ2NF9ycERtSTY5bk5nczhaTWpBTE1DZDJNMG1NczJMdkprcDBoc0xmUFk5cjFtOS1iN0UyZzl1Y0lCQmpwM19haEwxTDh6Q1I0NjlkZ2JDVDdDWQ?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVGhpeDRlX2hNX1RMYXBkUFZlT3JMc25heFBNYzhnUkZ2VnYxMzRhS3hyQlMyc2RjTko5Q3Q3aVpNRzU5ZVBkLUtiVGJQVFJob3Z4S1NKSVdGVU1SenlVLVI0VW9KVW9pV3Y2YWJ5QWNjcjNTM0FoUFkzVk1rNFFtTk9nWndJX3NiOS02clVKcjJJV21MRWNKRUFET2FFXzJENVHSAacBQVVfeXFMT0hIRjBIVWlGa0ZxVkZqYm80V2ZQbGYxNTRhYXlGbk1XZGxYeGN0bmJ4R3RkTVM4dTFYcHh2clZOOU9FT3kzblNPWkhoNkoxemMzeWFSSkFUcWNGZHBia3FCazd2QWhuY3phTlpDaENnYWFOUUlzRU04MmlhS2VvcjFITWUzdEhlZ0RLOTh6aGNEWnIyZ2ZWUUdqTkJxLWhQdXlRcXU1c3M?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanR3eURUUFc0NUxNN1kwTFcyTmNQZENtVUxJMnVaZ1J3RXE5bGwzR01HOEZveUxpNmlRckRqamhSeTVOYlRRcG4zV1MxTU5pTmt6NmItT0ZPWk1tcW5xanh1eW1oV0FJUWNLY0VJQmM0RVpHOEo5b3A5Z2pzMjdzVTU2SnlOR2thZW5HaktlN1dWMENLN253?oc=5",
@@ -499,10 +496,12 @@
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmNjV1ZpNFd4QkJ1RklRRjQ3NDQ1Mnl4b2wwUTZWOXNoU0NyUDFnY1Fsc21iVmdUc3RRc3VTRWpHV3RWMURMd3Rfa1NfeU5FUnhDbWgybTVobzBIbTVyR1VVSl9CdUk3ZzM3VTdDRHJVMnFJclpDc1F1aEFlYU1Jb3o5SUdWUnJwcXgxQnlJS2kxYW1wcDBfYm9fRjJ6Zw?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkwwYVNhM3RsWTFSLTNfR2Fxb0R4YTVlcGNLdXlCMGI0THQ0a2xIaWhHaWpRUW41SjQtXzF0YlJBQ1ZXZUFPZERCNVhTQUJySUFOeTg3QWk2WUR5OGdwczJ4eXF5Yl8zQ202VE4tVnNlTTdnRWM1M3NmMUoyVk11TDVLeERSWWJlUHZJU003Mzl0Z3phWnBrWTdBMWZWb0p6RE5JZElBRG10TnpkclE?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PcGdQTEpaQ2NvWGZ6Y0J0d2RpTm1PZUZiM2VSd1VRTnVMMkRDNExyWG1sdG5iQUdNdzNjdkJLQ29HNmdKZEc5R1lINHJwQ1BlLUxYck5TR3FCSnc?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMkwxOE0yZVljOHRYX3FjZG9aam9nRjFMYlM4bkM4UmNqM1FPdzV5R2RRSjZrSG81MnBsWXNNNlVPWWREZFpKeF9Fam9CNm5hR1EzZlotOS1mY1BsTmhuNElaWUNPMzZGb2dtRk5La2lIS3pXUlNUaWg0SnM5eXppenBYNlpCaG5SUmNlck1pVTJoQmxWX0RF?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMkwxOE0yZVljOHRYX3FjZG9aam9nRjFMYlM4bkM4UmNqM1FPdzV5R2RRSjZrSG81MnBsWXNNNlVPWWREZFpKeF9Fam9CNm5hR1EzZlotOS1mY1BsTmhuNElaWUNPMzZGb2dtRk5La2lIS3pXUlNUaWg0SnM5eXppenBYNlpCaG5SUmNlck1pVTJoQmxWX0RF?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdnl5NDByOTk0dzNqTEtfZjFOWV9DejdFQ0RPSlgycnZNNjBBQWVFU0x6Y0M1RFVGX0NvVVI3MG52OUcwa3hobWFUYUdRcmsxTnhOLVEwU0Y4X2JrajcwZEg0NEp4YVVKVkotQnB6aUtXTWN4Y3lka3hubmdGYklzcnJn?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbk0zamg5cUo2Z0ZrblMzQkpRQ2piV0pGeWhBQVMxcDN1OWhTeElmaG0tMVBjYlhrbVZqNVZQRnJEbFVnYVhYcFMzQ1ZzT1ZkbWFGdmFCRDVyanlRYjJJMkN1UG85ZkhBM1VLMHQ5QmJtdGxGczBaV09PRTBHOTh5aWpWaHR0ZEpNcVk1ZTRsSGxGWjRxMVAwMmxvUHBSZXBKRkVBQVBVZ09IXzd3TGE0Zg?oc=5"
   ],
   "recent_titles": [
-    "美國眾議院在輝達聽證會後通過收緊AI晶片出口管制的法案",
     "輝達計劃轉型為前沿模型公司：黃仁勳放眼龐大經常性收入並與頂級客戶競爭",
     "輝達因涉嫌AI晶片走私調查遭美國司法部傳喚",
     "中國針對美國AI晶片出口法案揚言報復 - NewsNation",
@@ -521,6 +520,7 @@
     "美國10年期公債殖利率突破5.07%，投資人等待聯準會會議紀錄以尋找1月升息線索",
     "報導指出Google預期明年AI晶片產量將追平輝達水準",
     "摩根士丹利預測通膨維持在目標之上，聯準會將於2027年升息三次",
-    "隨著10年期美債殖利率觸及5.087%，房貸利率可能攀升"
+    "隨著10年期美債殖利率觸及5.087%，房貸利率可能攀升",
+    "會議紀錄顯示：聯準會官員因通膨擔憂認為需進一步升息"
   ]
 }
