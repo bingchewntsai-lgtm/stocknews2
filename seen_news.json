@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzBpV0tic3FnOWtZb3g5cktDTW13VEJQNjJvY2tJdkVWM1JDcTlfMW9kdjAzb1RkWl9nZnZPSDZwdUo1NnJoYUpUVjdYaE1QcUFoRHlHRzJkQnhPdUNYeFdMSFpMOTNtOUQwS1NBTnQ2MlhKOXJWWjRCaFFSSGNCNUd0RGRTamhFZFdwMFZn?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3RSbjlzbTBQSW1NbFJtSV93cC1WTldMeVd3enFCeUJfc2FNR0h6YW83Rk1Qdkl5WWR3dS15SlVKcXduWFk2Z3I3Z05zMDNTVmlqLTNzcGVQS1dUWEdrQVl3UDNkYzU0c2ZBR0kwRm1ZWkJwempFZUxBbDdKdFNIM0JqOTNCUWdYZk9jVmRsVzRDcUJKTWc?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzg5V2t4Q01HUko4amhhc3plUHh6Q29nNnlSNDBhNlk5a3lPWkRqekdra1VpQm9DQzlicVBBcHlwMU13QU5Yck85VWNrVzByaVpGUmllZUFINDFHUDZXN21xVW10RXVlWnMyd2tlcUJURHlZUmk1Ym56dUM0dlRMcEhEdnhKX0ludTRZSWJjZmpZblNDS3pCbWI3cw?oc=5",
     "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
     "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
@@ -499,7 +497,9 @@
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUwxdWNyUHNBamZnRU5CT0E4UHFwNFlhU3pYY0lZQW5LYy1xNExYM3JvdWppUHduR09tUEd2aElwY0hTTE9Ba1o4aGdybWxiY1l1aFdIOXFzZ24yRWxHdmlDWkxfNHdUaFpWel9fQ0FtaHZjTjRjRy1yQS1CYVlPdVZtaUQ1d0ZodzM4MVBYaURvSVBzRkU4ZEEtbUUwbnVfUWhiRFV1Yw?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVUFQVmNDMTdNVHZHTjhoUTV3Z2pucXhDR1Z2dUpMSDBTclVZUlBFQ19vZkJjSEhnSzlWaUVLS2sxUTR2aWRtWXlMNno4NzM0bmNNeEEyWEtWNGhvVU8yM2hpWFYtVGc2WEZ4Qm9oc0hhVF85SUI4T1loOUhCSkpSNXZB?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlBuRFdsZkNzc1djWXFlMFdxT0tFODU1NGl4SzBjMzBIZERKQjBqbXcwMTEzeDhVbW5MNk9YMWI4bXJfV1YtVFZoLWxfenljMzFVajMwdHg1dEtENTBRYjlna1lXaENjZzRHOFVMelg5clNCeTdvS2dfaGN0NVItZ0NpaHlTOVI5VFBRODU2SjM5bmV5WDlNTmJIb0NwSDlXRzl2empnWkdqSlpsdV9WZ3ZtY3dtcTFfb3p0UmpTTzRfc0F2bC1yaWZpbFVFRS1BRHc?oc=5"
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlBuRFdsZkNzc1djWXFlMFdxT0tFODU1NGl4SzBjMzBIZERKQjBqbXcwMTEzeDhVbW5MNk9YMWI4bXJfV1YtVFZoLWxfenljMzFVajMwdHg1dEtENTBRYjlna1lXaENjZzRHOFVMelg5clNCeTdvS2dfaGN0NVItZ0NpaHlTOVI5VFBRODU2SjM5bmV5WDlNTmJIb0NwSDlXRzl2empnWkdqSlpsdV9WZ3ZtY3dtcTFfb3p0UmpTTzRfc0F2bC1yaWZpbFVFRS1BRHc?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVTJYYXZGT3RhUi1sdGk3eE55b1BnS0I2MWZLVHBmWFNSN2laeUtQQ05Ec3MyX1VFS3d0bXlST0poQnVOdXU3LURuWnVXeTJ2YmVBOVc5ektsS3V2eFlYM01EZmNMLVNxNnlHeUNqOEdmN29kOGo1eUFiV1o1U3VLaUJlcE1pb21UUmc3R1lDOHE0eXZDWDFV?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YRzdWRlFnbmlDb2xMaUVOMlg1RW1JZFJucjk3UE5uaVJvVXpVbFZUZ1B0MUYyd1daOHpydFZXWXJoWDdXUk84bGNqLUtUN1JWZWVXVVE4cS1RMUZ4NjNj?oc=5"
   ],
   "recent_titles": [
     "川普收回對AI晶片管制法案的支持—表示將不會簽署",
