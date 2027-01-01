@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOek1mb0t6Mlp1Q0Q3UWFVczhhcEVOaXl5MXQzMERHZ2kzc3VBVVh3dDVJZUxlVVA5WlVBekZEb195T1lUMlRYRHRjYUlLLWlxV1RTU21rUmJLT0ZzUUZfT2xDUjl3Qld0eGpSb1BLRkNHUjFQaWlJQ2RfMWI1cnR1dnBRd2VvZ1ZYY2FhR1BMYUhuVGd5RW5kN1ZsQWdVUnkyZTlrNENnMmtPaV96TFktWjhWbzNjS0lBUmdScVN5c1R1cGYwdlR3VGpuYm4?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Lemx5eDkxVnJzdmhFRTNURFU0bTBlVHluU3F0VktsLVRPWmZiRDBPbVQtT2l5ZjRNVmdrZVp6WVh3eWNURHRhWFdQTlhFTndBRmdCc2pVQTZSQVY1cEZEZmJn?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIQ2V1V1FHUHh4SXU0SHFkVEl1ZXVzVFVSUm5PdXRyTFQ4djMwNTNlbG5pQzl1VFVSV3ZxZzJIYzRYVUlQbHFwclNSWnV5aUZvSFgxTDcyaTBrZkR2NzBhWmlR?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVFjaGNHTUV1V2paYk1wNUk1X2FJcDUxbGNiSVFHUEI5Y1dDRS1IWVFla1M0czZDMml4aWljOFNmOFB3cTVYWFpOMWhpVGl1TEV3UEd0QnBpUTU2MnM4VUx4QjlndXowM3d3cXlYaDIwUk1KU3U1ZjJXM09ucUNJdmd1ZXg1R0txRS1vbE42VW5udnM4di01aHJUa1NIR1ZpdGpMc21nbmprYjZGQ0dNYkp3bnQ?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1BTZUNwdWZhNFA4OVgyQmpKVFEycHZ0Zkx4cXlkUllYOW5iQVpZSk5YcUNFV2V6UnpHVDAyTTJ1SlFjWXlpb3JOUGRMeTBnd0pvazNDaGdfeFcyT0lmSjNPMUxlS0hveWxoUEJfdndEalpBVGJHTUZYSUg3Qk9uUmtqQ3g1WVZ3bndjb0lyZUVBQUdhYm1CODdMV21oQUJWVjY5R3pHX05PRU15Ujktd2E2NA?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZV3JjbS1Yc2RTX3JQamdXbEV5Sll2eEMzNjNLS2hkOGNzRkR4NXBJQlAxTnMtLVlDdmRUMjREZnBiRktXMjNYakU4VEdBbmtuUDVhdTAxSmxNN0NUanB6cDl4RmJ4aFY2dzI3SXB0NHjSAXBBVV95cUxNM0NMd21COHRaR0hJUGc3NEliOWdHeE5aczZSVkdFMVZMY0U1cFlKdG9IZU10UlJ2a3FUNzBsaFM4QWN3aGQ2UUZSTXIyYjNzc2JFX1ZJSGtsOUJ4Z21ycHpKelA4bjBwLUZwQzdDTFJr?oc=5",
@@ -499,10 +496,12 @@
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05ZzkxTXpiYmR1TTUxbzVFX2hWNXlEYWdGLUtwc01UbnFfZDE5R18zQTRSTVNqZXMxcVkxbVd2bjJPZlFCREVNVXdLUQ?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1V6TElNM01qMzUtMW1wQkNDTUd2YjNkanBORVcwUTdNTFJYeko5VVA1NHlBZHRPQ0JLUWF1eVJDalFIYWtIZUVieGFCbnY1N0x0VDgydXU4N2JkNXVxYTBuU1VzNTR6NE1MOTYyS2p1NERpTzFWUTU0dFlQZjlqMEp2Mjczdkd0ZlZQUm5tU0VUZW1Hb3M3a0MyTHBGVzdmWXdZRDQ1VTRiQTZlM1RTSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXpCMUlDc0NWdGlqZ0FTcElQM0hIWExRLTV2Vm5INWEwZm9PczNFMXhGLXZGUU1LLUJzR2t3alRGY0J6c1FLV21BUmQtUTY1TElNQWQ4T0hFYTBQal80enJWY1VlTVpsUDRVRm4xeWtVR2ctMnVaSlhxT0pPNk0wdHNzb1N3TGxWNU1xUmstRVJULUkzRDVMaUx2M3ktV1VnUVZiRGtja0RxMWtlNlBGelZLSFl3WnpnQno4bzVmTUM4RjMyNWYxWXZ0Mmw2Z0hUYjZoVmxYMVRiY2VncDZqNw?oc=5"
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXpCMUlDc0NWdGlqZ0FTcElQM0hIWExRLTV2Vm5INWEwZm9PczNFMXhGLXZGUU1LLUJzR2t3alRGY0J6c1FLV21BUmQtUTY1TElNQWQ4T0hFYTBQal80enJWY1VlTVpsUDRVRm4xeWtVR2ctMnVaSlhxT0pPNk0wdHNzb1N3TGxWNU1xUmstRVJULUkzRDVMaUx2M3ktV1VnUVZiRGtja0RxMWtlNlBGelZLSFl3WnpnQno4bzVmTUM4RjMyNWYxWXZ0Mmw2Z0hUYjZoVmxYMVRiY2VncDZqNw?oc=5",
+    "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWRkR1JvMjdnYXI3VG5hQ1hVQ1MtT2haRkkybnJtSGd0bnpOeGhFSl96MG5VejgwRURxaDlyRlFHOXFjNHl5NHhNTGQyMEVMZWFDbjJqdnN3UkxndGlzdnVpRTd2QnByX2l6X05BOXhJbXB2bG85cDNFZVk4MFVrb2JfMVFnWWdUZjNZcDlyTnNsdlRQUDhHUDNwTlpsUUowekhmTXctRVQxVGM?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWtjSE1NZ0dlck9UMFF1eUxQUGZLU09CRmY3TGZZcmQ3cFVKbWhlVjNoSFB2eTE1VzFZWDN1bEJwaFNURFgxZVBCMFNzSXJtbDhDRW1OTXp4YWNKRy00b3hlam40OWx3X3RWN2FQM3QteDdGbTNfR2R0TUoxVEdmcXJTRTIzZ25aOFFDSGFHVG40Y1d2dEM5VHBNWnBlZXBHcmNxYWloYUVjNDTSAbABQVVfeXFMTmhESzlMa1ljNzgyd3A5Wmd5QlhYQVBER094Y1RDeDRWZVJJZWxNUUl5NU1Sem1fcnZaNnhsQWlfNXJZT21iQnJfeFppcjJId3J6d1VnVHVJXzBrZE9LSllWc0UzSkUzRjNuSFNQazhNVUJYbndYanZNVUkxQmw0Z25RUlp1SjRNWFhnalVFTXJBVVpSVjVoSDR2TlJ6ZEozYU9LSFBJSl9KVnlIXzlCaV8?oc=5"
   ],
   "recent_titles": [
-    "美股盤後：美國空襲古巴後股市期指下跌，晶片法案壓力續壓半導體股",
     "美股短交易周將透視聯準會動向，川普對古巴發動有限度空襲",
     "美中再次同意將關稅與港口費休兵期延長至2027年7月",
     "中國AI晶片限制可能引發台灣風險：哈佛大學包斯 - CNBC",
@@ -521,6 +520,7 @@
     "輝達砸61億美元向三星採購專屬AI晶片FC-BGA產線，超微與博通面臨缺料危機",
     "美國10年期公債殖利率因新的銅進口關稅升破5.15%",
     "川普將對加拿大汽車與汽車零件課徵35%關稅 - NBC News",
-    "長期美債殖利率飆升，20年期殖利率升至5.62%、10年期升至5.21%"
+    "長期美債殖利率飆升，20年期殖利率升至5.62%、10年期升至5.21%",
+    "傳輝達董事會「無意恢復」黃仁勳職務"
   ]
 }
